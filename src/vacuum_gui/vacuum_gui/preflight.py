@@ -127,7 +127,7 @@ def check_detector_model(cfg, ws=None):
 def check_map(cfg, ws=None):
     if cfg.slam:
         return Check('Map file', True, 'slam:=True builds the map while driving', level=INFO)
-    path = Path(cfg.resolved_map(paths.default_map(ws)))
+    path = Path(cfg.resolved_map(paths.default_map(ws, cfg.world)))
     if path.is_file():
         return Check('Map file', True, str(path))
     return Check('Map file', False, 'not found: %s' % path,
@@ -137,10 +137,11 @@ def check_map(cfg, ws=None):
 
 def check_world(cfg, ws=None):
     if cfg.sim == 'mujoco':
-        if cfg.world in ('living_room.world', 'living_room.xml'):
-            return Check('World file', True, 'MuJoCo living room')
-        return Check('World file', False, 'MuJoCo supports living_room.world',
-                     'Select living_room.world or switch the simulator to Gazebo.')
+        scene = paths.mujoco_scenes_dir(ws) / (Path(cfg.world).stem + '.xml')
+        if scene.stem != 'robot' and scene.is_file():
+            return Check('World file', True, str(scene))
+        return Check('World file', False, 'No MuJoCo scene for %s' % cfg.world,
+                     'Select a built-in environment or switch the simulator to Gazebo.')
     world = Path(paths.gazebo_share(ws)) / 'worlds' / str(cfg.world)
     if world.is_file():
         return Check('World file', True, str(world))
@@ -171,12 +172,7 @@ def check_mujoco():
 def check_dirt(cfg, ws=None):
     if cfg.dirt <= 0:
         return Check('Dirt layout', True, 'no dirt (dirt:=0)', level=INFO)
-    if cfg.slam and not cfg.map:
-        return Check('Dirt layout', False, 'dirt:=%d needs a map of the world to place patches '
-                                           'on reachable floor' % cfg.dirt,
-                     'dirt_map defaults to `map`, which slam:=True ignores; pass a saved map '
-                     'in the launch panel or use slam:=False')
-    path = Path(cfg.resolved_map(paths.default_map(ws)))
+    path = Path(cfg.resolved_map(paths.default_map(ws, cfg.world)))
     if not path.is_file():
         return Check('Dirt layout', False, 'dirt needs %s' % path, 'see the map check above')
     return Check('Dirt layout', True, '%d patches, seed %d' % (cfg.dirt, cfg.dirt_seed))

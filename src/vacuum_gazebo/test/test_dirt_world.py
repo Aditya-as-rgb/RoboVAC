@@ -4,6 +4,7 @@ import importlib.util
 import json
 import math
 import os
+from pathlib import Path
 import xml.etree.ElementTree as ET
 
 import numpy as np
@@ -18,6 +19,35 @@ SPEC.loader.exec_module(dw)
 WORLD = os.path.join(PKG, 'worlds', 'living_room.world')
 MAP = os.path.join(PKG, 'maps', 'living_room.yaml')
 SPAWN = (-2.0, -0.5)
+
+
+@pytest.mark.parametrize(('name', 'count'), [('kitchen', 18), ('office', 24), ('warehouse', 40)])
+def test_builtin_environment_map_matches_both_scenes_and_supports_dirt(tmp_path, name, count):
+    pkg = Path(PKG)
+    world_file = pkg / 'worlds' / f'{name}.world'
+    map_file = pkg / 'maps' / f'{name}.yaml'
+    scene_file = pkg.parent / 'vacuum_mujoco' / 'mjcf' / f'{name}.xml'
+    world = ET.parse(world_file).find('world')
+    scene = ET.parse(scene_file).find('worldbody')
+    fmap = dw.load_map(map_file)
+    result = dw.make_world(world_file, map_file, count, spawn=SPAWN, out_dir=tmp_path)
+
+    assert world.get('name') == 'default'
+    assert fmap.free[fmap.world_to_cell(*SPAWN)]
+    assert len(result['patches']) == count
+    assert all(fmap.free[fmap.world_to_cell(patch['x'], patch['y'])]
+               for patch in result['patches'])
+    assert len(scene.findall('geom')) == len(world.findall('model'))
+    for model in world.findall('model'):
+        name = model.get('name')
+        if name == 'floor':
+            continue
+        sdf_pose = tuple(map(float, model.findtext('pose').split()[:3]))
+        sdf_size = tuple(map(float, model.findtext('link/collision/geometry/box/size').split()))
+        geom = scene.find(f"geom[@name='{name}']")
+        assert tuple(map(float, geom.get('pos').split())) == pytest.approx(sdf_pose)
+        assert tuple(2 * float(value) for value in geom.get('size').split()) == pytest.approx(sdf_size)
+        assert fmap.blocked[fmap.world_to_cell(*sdf_pose[:2])]
 
 
 def write_map(tmp_path, grid, res=0.05, origin=(0.0, 0.0)):

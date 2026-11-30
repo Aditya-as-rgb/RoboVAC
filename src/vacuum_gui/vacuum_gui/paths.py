@@ -81,8 +81,17 @@ def maps_dir(ws=None):
     return _first_dir(ws / 'maps', gazebo_share(ws) / 'maps')
 
 
-def default_map(ws=None):
-    return maps_dir(ws) / 'living_room.yaml'
+def default_map(ws=None, world='living_room.world'):
+    ws = Path(ws or workspace_root())
+    name = Path(world).stem + '.yaml'
+    saved = ws / 'maps' / name
+    return saved if saved.is_file() else gazebo_share(ws) / 'maps' / name
+
+
+def mujoco_scenes_dir(ws=None):
+    ws = Path(ws or workspace_root())
+    return _first_dir(ws / 'src' / 'vacuum_mujoco' / 'mjcf',
+                      install_share('vacuum_mujoco', ws) / 'mjcf')
 
 
 def models_dir(ws=None):

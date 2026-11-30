@@ -42,7 +42,7 @@ import os
 from ament_index_python.packages import get_package_prefix, get_package_share_directory
 from launch import LaunchDescription
 from launch.actions import (DeclareLaunchArgument, EmitEvent, IncludeLaunchDescription, OpaqueFunction,
-                            RegisterEventHandler, TimerAction)
+                            RegisterEventHandler, SetLaunchConfiguration, TimerAction)
 from launch.event_handlers import OnProcessExit
 from launch.events import Shutdown
 from launch.conditions import IfCondition, LaunchConfigurationEquals
@@ -75,6 +75,15 @@ def generate_launch_description():
     coverage_share = get_package_share_directory('vacuum_coverage')
     teleop_share = get_package_share_directory('vacuum_teleop')
     vision_share = get_package_share_directory('vacuum_vision')
+
+    def set_world_defaults(context):
+        world = os.path.splitext(os.path.basename(LaunchConfiguration('world').perform(context)))[0]
+        defaults = {
+            'map': default_map(gazebo_share, world + '.yaml'),
+            'dirt': str({'kitchen': 18, 'office': 24, 'warehouse': 40}.get(world, 0)),
+        }
+        return [SetLaunchConfiguration(name, value) for name, value in defaults.items()
+                if name not in context.launch_configurations]
 
     def include(pkg_share, launch_file, args):
         return IncludeLaunchDescription(
@@ -157,16 +166,17 @@ def generate_launch_description():
                               description='Physics simulator backend'),
         DeclareLaunchArgument('slam', default_value='False', choices=['True', 'False'],
                               description='False: AMCL on `map`. True: map while driving.'),
+        DeclareLaunchArgument('world', default_value='living_room.world'),
+        OpaqueFunction(function=set_world_defaults),
         DeclareLaunchArgument(
             'map', default_value=default_map(gazebo_share),
-            description='Map yaml (slam:=False)'),
-        DeclareLaunchArgument('world', default_value='living_room.world'),
+            description='Map yaml (slam:=False). Defaults to the selected world’s map.'),
         DeclareLaunchArgument('x_pose', default_value='-2.0'),
         DeclareLaunchArgument('y_pose', default_value='-0.5'),
         DeclareLaunchArgument('odom_source', default_value='ground_truth',
                               choices=['ground_truth', 'robot_wheels']),
         DeclareLaunchArgument('dirt', default_value='0',
-                              description='number of dirt patches to scatter (0 = none)'),
+                              description='Dirt count (0 = none). Defaults to the selected world.'),
         DeclareLaunchArgument('dirt_seed', default_value='1',
                               description='same seed = same dirt layout'),
         DeclareLaunchArgument('dirt_map', default_value=LaunchConfiguration('map'),

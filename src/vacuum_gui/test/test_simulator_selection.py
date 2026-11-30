@@ -45,3 +45,27 @@ def test_mujoco_preflight_checks_optional_install_and_world(tmp_path, monkeypatc
     assert preflight.check_mujoco().ok
     assert preflight.check_world(StackConfig(sim='mujoco')).ok
     assert not preflight.check_world(StackConfig(sim='mujoco', world='house.world')).ok
+
+
+def test_environment_picker_replaces_previous_map_and_sets_cleaning_defaults():
+    app = QApplication.instance() or QApplication([])
+    panel = LaunchPanel()
+    panel.set_config(StackConfig(map='/old/map.yaml', x_pose=1, y_pose=1, dirt=3))
+
+    for world, count in [('kitchen', 18), ('office', 24), ('warehouse', 40)]:
+        index = panel.world.findText(f'{world}.world')
+        assert index >= 0
+        panel.world.setCurrentIndex(index)
+        panel.world.activated.emit(index)
+        cfg = panel.config()
+        assert cfg.world == f'{world}.world'
+        assert cfg.map == ''
+        assert (cfg.x_pose, cfg.y_pose, cfg.dirt) == (-2.0, -0.5, count)
+        assert f'{world}.yaml' in panel.command_text
+        assert '/old/map.yaml' not in panel.command_text
+        assert preflight.check_map(cfg).ok
+        assert preflight.check_dirt(cfg).ok
+        cfg.sim = 'mujoco'
+        assert preflight.check_world(cfg).ok
+
+    panel.close()

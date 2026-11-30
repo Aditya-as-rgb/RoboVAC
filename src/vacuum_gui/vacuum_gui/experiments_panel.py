@@ -155,7 +155,7 @@ class ExperimentsPanel(QWidget):
             on_event=lambda kind, payload: self.thread.event.emit(kind, payload),
             timeout_s=float(self.timeout.value()) * 60.0,
             base_config=self.base_config, runs_root=paths.runs_dir(),
-            ws_map=str(paths.default_map()))
+            ws_map=str(paths.default_map(world=self.base_config.world)))
         thread = RunnerThread(runner, self)
         runner.on_event = lambda kind, payload: thread.event.emit(kind, payload)
         thread.event.connect(self._on_event)

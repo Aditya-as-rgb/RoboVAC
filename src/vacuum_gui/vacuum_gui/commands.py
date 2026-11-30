@@ -66,7 +66,7 @@ class StackConfig:
 
     # --- launch-time, fixed for the lifetime of a run -----------------------
     slam: bool = False                       # False: AMCL on `map`; True: map while driving
-    map: str = ''                            # '' = <ws>/maps/living_room.yaml
+    map: str = ''                            # '' = default map for the selected world
     world: str = 'living_room.world'
     x_pose: float = -2.0
     y_pose: float = -0.5

@@ -318,6 +318,7 @@ class MainWindow(QMainWindow):
         self.dataset_panel = DatasetPanel(self)
         self.reports_panel = ReportsPanel(self)
         self.experiments_panel = ExperimentsPanel(self.cfg, self)
+        self.launch_panel.config_changed.connect(self.experiments_panel.apply_base_config)
         self.tools_panel = ToolsPanel(self.view_settings, self)
         self.log_console = LogConsole(self)
 
@@ -558,7 +559,7 @@ class MainWindow(QMainWindow):
         env = self.manager.env()
         if cfg.qt_platform:
             env['QT_QPA_PLATFORM'] = cfg.qt_platform
-        ok = self.manager.start('sim', cfg.stack_command(str(paths.default_map())), env=env,
+        ok = self.manager.start('sim', cfg.stack_command(paths.default_map(world=cfg.world)), env=env,
                                 on_exit=self._sim_exited)
         if not ok:
             self.toasts.show('Could not start ros2 launch - see the Log tab', 'error')
@@ -858,7 +859,7 @@ class MainWindow(QMainWindow):
     def _start_coverage(self, cfg):
         params = self._coverage_params_file(cfg)
         self._start_proc('coverage', 'Coverage mission',
-                         cfg.coverage_command(str(paths.default_map()), params,
+                         cfg.coverage_command(paths.default_map(world=cfg.world), params,
                                               autostart=cfg.autostart))
         self.mission_panel.set_running(True)
 

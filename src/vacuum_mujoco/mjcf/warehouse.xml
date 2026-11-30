@@ -1,0 +1,21 @@
+<mujoco model="RoboVAC warehouse">
+  <worldbody>
+    <light name="room_light" pos="0 0 8" dir="0.2 0.1 -1" directional="true" ambient=".42 .40 .38" diffuse=".65 .65 .62" />
+    <geom name="floor" type="plane" size="7 5.5 0.1" rgba="0.56 0.54 0.51 1" />
+    <geom name="wall_west" type="box" pos="-6.5 0 1" size="0.06 5.06 1" rgba="0.72 0.74 0.73 1" />
+    <geom name="wall_east" type="box" pos="6.5 0 1" size="0.06 5.06 1" rgba="0.72 0.74 0.73 1" />
+    <geom name="wall_south" type="box" pos="0 -5 1" size="6.5 0.06 1" rgba="0.72 0.74 0.73 1" />
+    <geom name="wall_north" type="box" pos="0 5 1" size="6.5 0.06 1" rgba="0.72 0.74 0.73 1" />
+    <geom name="rack_1_1" type="box" pos="-4.45 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
+    <geom name="rack_1_2" type="box" pos="-4.45 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
+    <geom name="rack_2_1" type="box" pos="-1.05 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
+    <geom name="rack_2_2" type="box" pos="-1.05 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
+    <geom name="rack_3_1" type="box" pos="2.1 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
+    <geom name="rack_3_2" type="box" pos="2.1 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
+    <geom name="rack_4_1" type="box" pos="4.65 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
+    <geom name="rack_4_2" type="box" pos="4.65 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
+    <geom name="loading_pallet_west" type="box" pos="-5.61 0.05 0.26" size="0.42 0.475 0.26" rgba="0.64 0.45 0.31 1" />
+    <geom name="loading_pallet_east" type="box" pos="5.69 3.5 0.34" size="0.4 0.55 0.34" rgba="0.64 0.45 0.31 1" />
+    <geom name="outbound_crates" type="box" pos="0.76 -4.4 0.39" size="0.54 0.44 0.39" rgba="0.64 0.45 0.31 1" />
+  </worldbody>
+</mujoco>

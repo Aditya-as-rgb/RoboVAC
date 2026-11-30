@@ -23,7 +23,7 @@ by Maker's Pet / KAIA.AI (Apache-2.0) — see [NOTICE](NOTICE).
 | Package | Contents |
 |---|---|
 | `vacuum_description` | URDF xacro (body, wheels, LiDAR, ToF, side ranges, IMU, bumpers, floor camera, gz plugins), `gz_bridge.yaml`, RViz configs |
-| `vacuum_gazebo` | `worlds/living_room.world`, models, `maps/`, `launch/sim.launch.py`, dirt scripts (`dirt_world`, `dirt_cleaner`, `dirt_labels`, `dirt_dataset`) |
+| `vacuum_gazebo` | Four worlds and their maps, models, `launch/sim.launch.py`, dirt scripts (`dirt_world`, `dirt_cleaner`, `dirt_labels`, `dirt_dataset`) |
 | `vacuum_mujoco` | Optional MuJoCo backend with hand-written MJCF, wheel control, and ROS sensor publishers |
 | `vacuum_bringup` | `vacuum.launch.py` (everything), `navigation.launch.py` (SLAM or AMCL + Nav2), `config/navigation.yaml`, `save_map.sh` |
 | `vacuum_coverage` | coverage mission, meter, re-clean pass, run report, offline planner/preview |
@@ -162,15 +162,15 @@ Those tests are what CI runs on every push (`.github/workflows/tests.yml`): a ba
 |---|---|---|
 | `sim` | `gazebo` | `gazebo` or the optional `mujoco` backend |
 | `slam` | `False` | `True` = SLAM instead of AMCL on a saved map (**capitalised** — the launch files declare `choices=['True','False']`; `slam:=true` is rejected) |
-| `map` | `<ws>/maps/living_room.yaml` | map for AMCL, the meter and the planner; falls back to the copy inside `vacuum_gazebo/maps` |
-| `world`, `x_pose`, `y_pose` | `living_room.world`, `-2.0`, `-0.5` | Gazebo world and spawn pose |
+| `map` | YAML matching `world` | map for AMCL, the meter and the planner. A same-named file in `<ws>/maps` takes precedence over the shipped map |
+| `world`, `x_pose`, `y_pose` | `living_room.world`, `-2.0`, `-0.5` | simulation environment and spawn pose |
 | `odom_source` | `ground_truth` | or `robot_wheels` (drifts, for realism) |
 | `headless`, `rviz` | `false`, `true` | windows on/off |
 | `teleop` | `joy` | `none` = no gamepad process |
 | `coverage`, `meter`, `autostart` | `true`, `true`, `false` | mission, meter, clean without a service call |
 | `reclean_source` | `map` | `map` (from coverage gaps) or `vision` (`/dirt/detections`) |
 | `cameras`, `detector` | `false`, `false` | floor camera; detector (`detector:=true` turns the camera on) |
-| `dirt`, `dirt_seed`, `dirt_scale`, `dirt_stubborn`, `dirt_brush`, `dirt_clean`, `dirt_randomize` | `0`, `1`, `1.0`, `0.15`, `0.20`, `true`, `false` | dirt layout (below) |
+| `dirt`, `dirt_seed`, `dirt_scale`, `dirt_stubborn`, `dirt_brush`, `dirt_clean`, `dirt_randomize` | world default, `1`, `1.0`, `0.15`, `0.20`, `true`, `false` | dirt layout. Set `dirt:=0` for a clean floor |
 | `collect_dataset`, `dataset_dir`, `dataset_max_s` | `false`, `~/vacuum_runs/dataset`, `3600` | labelled-frame recorder |
 | `nav_delay` | `8.0` | seconds Gazebo gets before Nav2 starts |
 | `qt_platform` | `xcb` | Gazebo GUI through XWayland (Hyprland/Wayland) |
@@ -199,6 +199,32 @@ OGRE/EGL error.
 **`vacuum_gui/gui.launch.py`** — the panel only (`xcb`, `theme`, `no_ros`). It starts the
 simulation itself, so there is never a second Gazebo.
 
+### Built-in environments
+
+| World | Layout | Default dirt patches |
+|---|---|---:|
+| `living_room.world` | Furniture and rug | 0 |
+| `kitchen.world` | Counter runs, appliances and a central island | 18 |
+| `office.world` | Partitioned work areas with desks and branching paths | 24 |
+| `warehouse.world` | Long rack aisles, a cross-aisle and loading pallets | 40 |
+
+```bash
+ros2 launch vacuum_bringup vacuum.launch.py world:=warehouse.world autostart:=true
+```
+
+The new rooms share geometry between Gazebo, MuJoCo and the occupancy maps. Run
+`python3 tools/generate_environments.py` after editing their layouts in that script.
+
+Map-based coverage and the simulated brush need no training images. For vision-guided
+re-cleaning, try the current detector on each new floor with held-out dirt seeds. If
+you see missed patches or false detections, record more labeled simulated frames using
+the existing collector. Collect a mix of positive examples and clean floor from the
+rooms where the detector struggles. Use separate runs for training and evaluation.
+
+```bash
+SEED0=100 PATCHES=18 tools/dirt_dataset/collect_dataset.sh 10 world:=kitchen.world
+```
+
 ## Optional MuJoCo backend
 
 Install the Jazzy simulator and its wheel and joint-state controllers, then build the backend.
@@ -220,8 +246,8 @@ transform used by the camera labeller. `odom_source:=robot_wheels` gives wheel o
 ownership of `/odom` and exposes the body pose on `/odom_truth` for comparison. Use ground
 truth for labelled dataset collection.
 
-MuJoCo supports the checked-in `living_room.world` and uses compound primitives for furniture
-that has mesh collisions in Gazebo. The RGB camera runs when requested with `cameras:=true`,
+MuJoCo supports all four built-in environments. It uses compound primitives for living-room
+furniture that has mesh collisions in Gazebo. The RGB camera runs when requested with `cameras:=true`,
 `detector:=true`, `reclean_source:=vision`, or `collect_dataset:=true`. Both backends use the
 same dirt generator, seed, map and brush model. This backend is for simulation. Hardware
 performance and transfer from simulated images have yet to be evaluated.
@@ -364,6 +390,9 @@ detector. The PPO policy has yet to be tested in Gazebo, MuJoCo, or on hardware.
 
 One PySide6 window starts and stops the stack, shows the camera and map, and drives the
 robot. In the **Stack** tab, select **Gazebo** or **MuJoCo** under **Simulator** before starting.
+Use **Environment** to pick a world with its matching navigation map, spawn pose and dirt
+count. **Map override** lets you load a separately saved map. Stop the stack before
+choosing another environment.
 Select **Enable front floor camera** to see the raw feed in the **Camera** tab. The camera
 also appears in RViz when RViz is enabled. Turn off **Headless** to open the simulator window.
 

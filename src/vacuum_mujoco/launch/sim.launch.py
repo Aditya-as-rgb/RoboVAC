@@ -90,8 +90,8 @@ def _launch(context):
     gazebo = Path(get_package_share_directory('vacuum_gazebo'))
     world = arg('world')
     world_path = share / 'mjcf' / f'{Path(world).stem}.xml'
-    if world not in ('living_room.world', 'living_room.xml'):
-        raise ValueError(f'MuJoCo supports living_room.world, got {world!r}')
+    if world_path.stem == 'robot' or not world_path.is_file():
+        raise ValueError(f'No MuJoCo scene for {world!r}')
     spawn = (float(arg('x_pose')), float(arg('y_pose')))
     if not all(math.isfinite(value) for value in spawn):
         raise ValueError('Both spawn coordinates must be finite.')

@@ -48,6 +48,8 @@ FIELD_LABELS = {
     'nav_delay': 'Nav2 delay', 'qt_platform': 'Qt platform',
 }
 
+ENVIRONMENT_DIRT = {'living_room': 0, 'kitchen': 18, 'office': 24, 'warehouse': 40}
+
 
 class PreflightDialog(QDialog):
     """The pre-flight result, with a one-click way out of the common failure.
@@ -104,6 +106,7 @@ class PreflightDialog(QDialog):
 
 
 class LaunchPanel(QWidget):
+    config_changed = Signal(object)
     start_requested = Signal(object)          # StackConfig
     stop_requested = Signal()
     restart_requested = Signal(object)        # StackConfig
@@ -160,13 +163,19 @@ class LaunchPanel(QWidget):
         # keep the natural height inside the scroll area instead of squeezing groups
         form.setSizeConstraint(QLayout.SizeConstraint.SetMinimumSize)
 
-        mode_box = QGroupBox('Mode, map and world')
+        mode_box = QGroupBox('Environment and navigation')
         mode_layout = QFormLayout(mode_box)
         self.sim = QComboBox()
         for value, label in SIMULATORS.items():
             self.sim.addItem(label, value)
         self._add(mode_layout, 'sim', 'Simulator', self.sim, launch=True,
-                  tip='MuJoCo requires the optional Jazzy packages and supports the living room.')
+                  tip='MuJoCo requires the optional Jazzy packages.')
+        self.world = QComboBox()
+        self.world.setEditable(True)
+        self.world.setInsertPolicy(QComboBox.InsertPolicy.NoInsert)
+        self._fill_worlds()
+        self._add(mode_layout, 'world', 'Environment', self.world, launch=True,
+                  tip='Pick a world and its matching navigation map.')
         self.slam = QComboBox()
         self.slam.addItem('Localize on a saved map (slam:=False)', False)
         self.slam.addItem('Map while driving (slam:=True)', True)
@@ -181,20 +190,15 @@ class LaunchPanel(QWidget):
         self.map.setInsertPolicy(QComboBox.InsertPolicy.NoInsert)
         self.map.setMinimumWidth(150)
         self._fill_maps()
-        self.map.lineEdit().setPlaceholderText('default: %s' % paths.default_map())
         browse_map = QToolButton()
         browse_map.setText('…')
         browse_map.setToolTip('Pick a map yaml from the workspace maps/ folder')
         browse_map.clicked.connect(self._browse_map)
         map_h.addWidget(self.map, 1)
         map_h.addWidget(browse_map)
-        self._add(mode_layout, 'map', 'Map', map_row, launch=True,
-                  tip='Empty = <workspace>/maps/living_room.yaml')
-        self.world = QComboBox()
-        self.world.setEditable(True)
-        self._fill_worlds()
-        self._add(mode_layout, 'world', 'World', self.world, launch=True,
-                  tip='A .world file in vacuum_gazebo/worlds')
+        self._add(mode_layout, 'map', 'Map override', map_row, launch=True,
+                  tip='Leave blank to use the selected environment’s map.')
+        self._fields['map'] = self.map
         pose_row = QWidget()
         pose_h = QHBoxLayout(pose_row)
         pose_h.setContentsMargins(0, 0, 0, 0)
@@ -438,6 +442,9 @@ class LaunchPanel(QWidget):
         outer.addLayout(button_row)
 
         self._connect_live()
+        self.world.activated.connect(self._select_environment)
+        self.world.editTextChanged.connect(self._changed)
+        self.map.editTextChanged.connect(self._changed)
         self.refresh_leftovers()
 
     # --------------------------------------------------------------- building --
@@ -480,23 +487,27 @@ class LaunchPanel(QWidget):
     def _fill_maps(self):
         self.map.clear()
         self.map.addItem('')
-        folder = paths.maps_dir()
-        try:
-            for path in sorted(folder.glob('*.yaml')):
-                self.map.addItem(str(path))
-        except OSError:
-            pass
+        folders = (paths.maps_dir(), paths.gazebo_share() / 'maps')
+        for path in sorted({path for folder in folders for path in folder.glob('*.yaml')}):
+            self.map.addItem(str(path))
         self.map.setCurrentIndex(0)
 
     def _fill_worlds(self):
         self.world.clear()
-        try:
-            for path in sorted((Path(paths.gazebo_share()) / 'worlds').glob('*.world')):
-                self.world.addItem(path.name)
-        except OSError:
-            pass
-        if self.world.count() == 0:
-            self.world.addItem('living_room.world')
+        worlds = [name + '.world' for name in ENVIRONMENT_DIRT]
+        extras = (paths.gazebo_share() / 'worlds').glob('*.world')
+        self.world.addItems(worlds + sorted(path.name for path in extras
+                                          if path.name not in worlds))
+
+    def _select_environment(self, index):
+        world = self.world.itemText(index)
+        self._set('map', '')
+        count = ENVIRONMENT_DIRT.get(Path(world).stem)
+        if count is not None:
+            self._set('x_pose', -2.0)
+            self._set('y_pose', -0.5)
+            self._set('dirt', count)
+        self._changed()
 
     def _browse_map(self):
         start = str(paths.maps_dir())
@@ -542,9 +553,11 @@ class LaunchPanel(QWidget):
         try:
             if isinstance(widget, QComboBox):
                 index = widget.findData(value)
+                if index < 0 and widget.isEditable():
+                    index = widget.findText(value)
                 if index >= 0:
                     widget.setCurrentIndex(index)
-                elif isinstance(value, str):
+                if widget.isEditable() and isinstance(value, str):
                     widget.setEditText(value)
             elif isinstance(widget, QCheckBox):
                 widget.setChecked(bool(value))
@@ -596,19 +609,7 @@ class LaunchPanel(QWidget):
         self._building = True
         try:
             for name, value in cfg.to_dict().items():
-                if name == 'map':
-                    continue
                 self._set(name, value)
-            self.map.blockSignals(True)
-            if cfg.map:
-                index = self.map.findText(cfg.map)
-                if index >= 0:
-                    self.map.setCurrentIndex(index)
-                else:
-                    self.map.setEditText(cfg.map)
-            else:
-                self.map.setCurrentIndex(0)
-            self.map.blockSignals(False)
         finally:
             self._building = False
         self._changed()
@@ -639,10 +640,12 @@ class LaunchPanel(QWidget):
     def _changed(self, *_args):
         if self._building:
             return
-        self._update_preview()
+        cfg = self.config()
+        self._update_preview(cfg)
         if self._running:
             self._update_restart_state()
         self._update_detector_hint()
+        self.config_changed.emit(cfg)
 
     def _update_detector_hint(self):
         camera_off = self._running and not StackConfig.from_dict(self._applied).camera_needed
@@ -734,10 +737,12 @@ class LaunchPanel(QWidget):
             self.leftovers.setStyleSheet('')
 
     # ---------------------------------------------------------------- preview --
-    def _update_preview(self):
-        cfg = self.config()
+    def _update_preview(self, cfg=None):
+        cfg = cfg or self.config()
+        map_path = paths.default_map(world=cfg.world)
+        self.map.lineEdit().setPlaceholderText('Default: %s' % map_path.name)
         lines = ['# 1. simulation + Nav2 (fixed until restart)',
-                 shell_join(cfg.stack_command(self._default_map()))]
+                 shell_join(cfg.stack_command(map_path))]
         live = []
         if cfg.teleop:
             live.append('# gamepad: ' + shell_join(cfg.teleop_command()))
@@ -747,16 +752,13 @@ class LaunchPanel(QWidget):
             live.append('# recording: ' + shell_join(cfg.dataset_command()))
         if cfg.coverage:
             live.append('# mission: ' + shell_join(cfg.coverage_command(
-                self._default_map(), autostart=cfg.autostart)))
+                map_path, autostart=cfg.autostart)))
         if cfg.rviz:
             live.append('# RViz: ' + shell_join(cfg.rviz_command()))
         text = '\n'.join(lines + live)
         self.command_text = text
         if self.preview.toPlainText() != text:
             self.preview.setPlainText(text)
-
-    def _default_map(self):
-        return str(paths.default_map())
 
     def _copy_command(self):
         from PySide6.QtWidgets import QApplication
