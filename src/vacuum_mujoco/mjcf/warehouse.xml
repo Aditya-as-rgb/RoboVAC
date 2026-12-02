@@ -1,21 +1,426 @@
 <mujoco model="RoboVAC warehouse">
   <worldbody>
-    <light name="room_light" pos="0 0 8" dir="0.2 0.1 -1" directional="true" ambient=".42 .40 .38" diffuse=".65 .65 .62" />
+    <light name="room_light" pos="0 0 8" dir="0.2 0.1 -1" directional="true" ambient=".34 .32 .30" diffuse=".49 .49 .47" specular=".08 .08 .08" />
     <geom name="floor" type="plane" size="7 5.5 0.1" rgba="0.56 0.54 0.51 1" />
-    <geom name="wall_west" type="box" pos="-6.5 0 1" size="0.06 5.06 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="wall_east" type="box" pos="6.5 0 1" size="0.06 5.06 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="wall_south" type="box" pos="0 -5 1" size="6.5 0.06 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="wall_north" type="box" pos="0 5 1" size="6.5 0.06 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="rack_1_1" type="box" pos="-4.45 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
-    <geom name="rack_1_2" type="box" pos="-4.45 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
-    <geom name="rack_2_1" type="box" pos="-1.05 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
-    <geom name="rack_2_2" type="box" pos="-1.05 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
-    <geom name="rack_3_1" type="box" pos="2.1 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
-    <geom name="rack_3_2" type="box" pos="2.1 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
-    <geom name="rack_4_1" type="box" pos="4.65 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
-    <geom name="rack_4_2" type="box" pos="4.65 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" />
-    <geom name="loading_pallet_west" type="box" pos="-5.61 0.05 0.26" size="0.42 0.475 0.26" rgba="0.64 0.45 0.31 1" />
-    <geom name="loading_pallet_east" type="box" pos="5.69 3.5 0.34" size="0.4 0.55 0.34" rgba="0.64 0.45 0.31 1" />
-    <geom name="outbound_crates" type="box" pos="0.76 -4.4 0.39" size="0.54 0.44 0.39" rgba="0.64 0.45 0.31 1" />
+    <body name="floor_visuals">
+      <geom name="floor_aisle_stripe_0_-1" type="box" pos="-5.04 -2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_0_1" type="box" pos="-5.04 2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_1_-1" type="box" pos="-3.87 -2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_1_1" type="box" pos="-3.87 2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_2_-1" type="box" pos="-1.63 -2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_2_1" type="box" pos="-1.63 2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_3_-1" type="box" pos="-0.47 -2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_3_1" type="box" pos="-0.47 2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_4_-1" type="box" pos="1.52 -2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_4_1" type="box" pos="1.52 2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_5_-1" type="box" pos="2.68 -2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_5_1" type="box" pos="2.68 2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_6_-1" type="box" pos="4.07 -2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_6_1" type="box" pos="4.07 2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_7_-1" type="box" pos="5.23 -2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_aisle_stripe_7_1" type="box" pos="5.23 2.68 0.002" size="0.019 1.36 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_cross_aisle_stripe_-1" type="box" pos="0 -1.03 0.002" size="6.2 0.024 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_cross_aisle_stripe_1" type="box" pos="0 1.03 0.002" size="6.2 0.024 0.0005" quat="1 0 0 0" rgba="0.69 0.61 0.4 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="wall_west" type="box" pos="-6.5 0 1" size="0.06 5.06 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="wall_east" type="box" pos="6.5 0 1" size="0.06 5.06 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="wall_south" type="box" pos="0 -5 1" size="6.5 0.06 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="wall_north" type="box" pos="0 5 1" size="6.5 0.06 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="rack_1_1" type="box" pos="-4.45 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" group="3" />
+    <body name="rack_1_1_visuals" pos="-4.45 -2.45 0">
+      <geom name="rack_1_1_left_upright_-1" type="box" pos="0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_left_upright_1" type="box" pos="-0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_middle_upright_-1" type="box" pos="0.327 -2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_middle_upright_1" type="box" pos="-0.327 2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_right_upright_-1" type="box" pos="0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_right_upright_1" type="box" pos="-0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_beam_0_-1" type="box" pos="0.321 -1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_beam_0_1" type="box" pos="-0.321 1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_shelf_0" type="box" pos="0 0 0.246" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_beam_1_-1" type="box" pos="0.321 -1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_beam_1_1" type="box" pos="-0.321 1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_shelf_1" type="box" pos="0 0 0.756" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_beam_2_-1" type="box" pos="0.321 -1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_beam_2_1" type="box" pos="-0.321 1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_shelf_2" type="box" pos="0 0 1.266" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_0" type="box" pos="-0.079 -0.95 0.404" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_0_tape" type="box" pos="-0.079 -0.95 0.5505" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_0_label" type="box" pos="0.005 -0.862 0.5505" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_1" type="box" pos="0.079 -0.39 0.384" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_1_tape" type="box" pos="0.079 -0.39 0.5105" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_1_label" type="box" pos="0.163 -0.3152 0.5105" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_2" type="box" pos="-0.079 0.43 0.429" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_2_tape" type="box" pos="-0.079 0.43 0.6005" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_2_label" type="box" pos="0.005 0.529 0.6005" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_3" type="box" pos="0.079 0.98 0.404" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_3_tape" type="box" pos="0.079 0.98 0.5505" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_0_3_label" type="box" pos="0.163 1.068 0.5505" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_1_0" type="box" pos="-0.079 -0.95 0.894" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_1_0_tape" type="box" pos="-0.079 -0.95 1.0205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_1_0_label" type="box" pos="0.005 -0.8752 1.0205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_1_3" type="box" pos="0.079 0.98 0.894" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_1_3_tape" type="box" pos="0.079 0.98 1.0205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_1_3_label" type="box" pos="0.163 1.0548 1.0205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_0" type="box" pos="-0.079 -0.95 1.449" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_0_tape" type="box" pos="-0.079 -0.95 1.6205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_0_label" type="box" pos="0.005 -0.851 1.6205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_1" type="box" pos="0.079 -0.39 1.424" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_1_tape" type="box" pos="0.079 -0.39 1.5705" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_1_label" type="box" pos="0.163 -0.302 1.5705" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_2" type="box" pos="-0.079 0.43 1.404" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_2_tape" type="box" pos="-0.079 0.43 1.5305" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_2_label" type="box" pos="0.005 0.5048 1.5305" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_3" type="box" pos="0.079 0.98 1.449" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_3_tape" type="box" pos="0.079 0.98 1.6205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_1_carton_2_3_label" type="box" pos="0.163 1.079 1.6205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="rack_1_2" type="box" pos="-4.45 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" group="3" />
+    <body name="rack_1_2_visuals" pos="-4.45 2.45 0">
+      <geom name="rack_1_2_left_upright_-1" type="box" pos="0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_left_upright_1" type="box" pos="-0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_middle_upright_-1" type="box" pos="0.327 -2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_middle_upright_1" type="box" pos="-0.327 2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_right_upright_-1" type="box" pos="0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_right_upright_1" type="box" pos="-0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_beam_0_-1" type="box" pos="0.321 -1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_beam_0_1" type="box" pos="-0.321 1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_shelf_0" type="box" pos="0 0 0.246" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_beam_1_-1" type="box" pos="0.321 -1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_beam_1_1" type="box" pos="-0.321 1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_shelf_1" type="box" pos="0 0 0.756" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_beam_2_-1" type="box" pos="0.321 -1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_beam_2_1" type="box" pos="-0.321 1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_shelf_2" type="box" pos="0 0 1.266" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_0_0" type="box" pos="-0.079 -0.95 0.384" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_0_0_tape" type="box" pos="-0.079 -0.95 0.5105" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_0_0_label" type="box" pos="0.005 -0.8752 0.5105" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_0_1" type="box" pos="0.079 -0.39 0.429" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_0_1_tape" type="box" pos="0.079 -0.39 0.6005" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_0_1_label" type="box" pos="0.163 -0.291 0.6005" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_1_1" type="box" pos="0.079 -0.39 0.914" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_1_1_tape" type="box" pos="0.079 -0.39 1.0605" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_1_1_label" type="box" pos="0.163 -0.302 1.0605" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_1_2" type="box" pos="-0.079 0.43 0.894" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_1_2_tape" type="box" pos="-0.079 0.43 1.0205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_1_2_label" type="box" pos="0.005 0.5048 1.0205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_1_3" type="box" pos="0.079 0.98 0.939" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_1_3_tape" type="box" pos="0.079 0.98 1.1105" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_1_3_label" type="box" pos="0.163 1.079 1.1105" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_2_0" type="box" pos="-0.079 -0.95 1.424" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_2_0_tape" type="box" pos="-0.079 -0.95 1.5705" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_2_0_label" type="box" pos="0.005 -0.862 1.5705" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_2_1" type="box" pos="0.079 -0.39 1.404" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_2_1_tape" type="box" pos="0.079 -0.39 1.5305" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_2_1_label" type="box" pos="0.163 -0.3152 1.5305" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_2_2" type="box" pos="-0.079 0.43 1.449" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_2_2_tape" type="box" pos="-0.079 0.43 1.6205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_1_2_carton_2_2_label" type="box" pos="0.005 0.529 1.6205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="rack_2_1" type="box" pos="-1.05 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" group="3" />
+    <body name="rack_2_1_visuals" pos="-1.05 -2.45 0">
+      <geom name="rack_2_1_left_upright_-1" type="box" pos="0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_left_upright_1" type="box" pos="-0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_middle_upright_-1" type="box" pos="0.327 -2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_middle_upright_1" type="box" pos="-0.327 2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_right_upright_-1" type="box" pos="0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_right_upright_1" type="box" pos="-0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_beam_0_-1" type="box" pos="0.321 -1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_beam_0_1" type="box" pos="-0.321 1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_shelf_0" type="box" pos="0 0 0.246" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_beam_1_-1" type="box" pos="0.321 -1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_beam_1_1" type="box" pos="-0.321 1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_shelf_1" type="box" pos="0 0 0.756" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_beam_2_-1" type="box" pos="0.321 -1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_beam_2_1" type="box" pos="-0.321 1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_shelf_2" type="box" pos="0 0 1.266" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_0_0" type="box" pos="-0.079 -0.95 0.384" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_0_0_tape" type="box" pos="-0.079 -0.95 0.5105" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_0_0_label" type="box" pos="0.005 -0.8752 0.5105" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_0_1" type="box" pos="0.079 -0.39 0.429" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_0_1_tape" type="box" pos="0.079 -0.39 0.6005" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_0_1_label" type="box" pos="0.163 -0.291 0.6005" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_0_2" type="box" pos="-0.079 0.43 0.404" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_0_2_tape" type="box" pos="-0.079 0.43 0.5505" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_0_2_label" type="box" pos="0.005 0.518 0.5505" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_1_2" type="box" pos="-0.079 0.43 0.894" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_1_2_tape" type="box" pos="-0.079 0.43 1.0205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_1_2_label" type="box" pos="0.005 0.5048 1.0205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_1_3" type="box" pos="0.079 0.98 0.939" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_1_3_tape" type="box" pos="0.079 0.98 1.1105" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_1_3_label" type="box" pos="0.163 1.079 1.1105" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_0" type="box" pos="-0.079 -0.95 1.424" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_0_tape" type="box" pos="-0.079 -0.95 1.5705" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_0_label" type="box" pos="0.005 -0.862 1.5705" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_1" type="box" pos="0.079 -0.39 1.404" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_1_tape" type="box" pos="0.079 -0.39 1.5305" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_1_label" type="box" pos="0.163 -0.3152 1.5305" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_2" type="box" pos="-0.079 0.43 1.449" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_2_tape" type="box" pos="-0.079 0.43 1.6205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_2_label" type="box" pos="0.005 0.529 1.6205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_3" type="box" pos="0.079 0.98 1.424" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_3_tape" type="box" pos="0.079 0.98 1.5705" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_1_carton_2_3_label" type="box" pos="0.163 1.068 1.5705" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="rack_2_2" type="box" pos="-1.05 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" group="3" />
+    <body name="rack_2_2_visuals" pos="-1.05 2.45 0">
+      <geom name="rack_2_2_left_upright_-1" type="box" pos="0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_left_upright_1" type="box" pos="-0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_middle_upright_-1" type="box" pos="0.327 -2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_middle_upright_1" type="box" pos="-0.327 2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_right_upright_-1" type="box" pos="0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_right_upright_1" type="box" pos="-0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_beam_0_-1" type="box" pos="0.321 -1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_beam_0_1" type="box" pos="-0.321 1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_shelf_0" type="box" pos="0 0 0.246" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_beam_1_-1" type="box" pos="0.321 -1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_beam_1_1" type="box" pos="-0.321 1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_shelf_1" type="box" pos="0 0 0.756" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_beam_2_-1" type="box" pos="0.321 -1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_beam_2_1" type="box" pos="-0.321 1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_shelf_2" type="box" pos="0 0 1.266" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_0_0" type="box" pos="-0.079 -0.95 0.429" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_0_0_tape" type="box" pos="-0.079 -0.95 0.6005" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_0_0_label" type="box" pos="0.005 -0.851 0.6005" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_0_3" type="box" pos="0.079 0.98 0.429" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_0_3_tape" type="box" pos="0.079 0.98 0.6005" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_0_3_label" type="box" pos="0.163 1.079 0.6005" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_0" type="box" pos="-0.079 -0.95 0.914" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_0_tape" type="box" pos="-0.079 -0.95 1.0605" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_0_label" type="box" pos="0.005 -0.862 1.0605" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_1" type="box" pos="0.079 -0.39 0.894" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_1_tape" type="box" pos="0.079 -0.39 1.0205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_1_label" type="box" pos="0.163 -0.3152 1.0205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_2" type="box" pos="-0.079 0.43 0.939" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_2_tape" type="box" pos="-0.079 0.43 1.1105" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_2_label" type="box" pos="0.005 0.529 1.1105" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_3" type="box" pos="0.079 0.98 0.914" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_3_tape" type="box" pos="0.079 0.98 1.0605" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_1_3_label" type="box" pos="0.163 1.068 1.0605" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_2_0" type="box" pos="-0.079 -0.95 1.404" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_2_0_tape" type="box" pos="-0.079 -0.95 1.5305" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_2_0_label" type="box" pos="0.005 -0.8752 1.5305" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_2_1" type="box" pos="0.079 -0.39 1.449" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_2_1_tape" type="box" pos="0.079 -0.39 1.6205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_2_2_carton_2_1_label" type="box" pos="0.163 -0.291 1.6205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="rack_3_1" type="box" pos="2.1 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" group="3" />
+    <body name="rack_3_1_visuals" pos="2.1 -2.45 0">
+      <geom name="rack_3_1_left_upright_-1" type="box" pos="0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_left_upright_1" type="box" pos="-0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_middle_upright_-1" type="box" pos="0.327 -2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_middle_upright_1" type="box" pos="-0.327 2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_right_upright_-1" type="box" pos="0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_right_upright_1" type="box" pos="-0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_beam_0_-1" type="box" pos="0.321 -1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_beam_0_1" type="box" pos="-0.321 1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_shelf_0" type="box" pos="0 0 0.246" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_beam_1_-1" type="box" pos="0.321 -1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_beam_1_1" type="box" pos="-0.321 1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_shelf_1" type="box" pos="0 0 0.756" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_beam_2_-1" type="box" pos="0.321 -1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_beam_2_1" type="box" pos="-0.321 1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_shelf_2" type="box" pos="0 0 1.266" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_0_0" type="box" pos="-0.079 -0.95 0.429" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_0_0_tape" type="box" pos="-0.079 -0.95 0.6005" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_0_0_label" type="box" pos="0.005 -0.851 0.6005" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_0_1" type="box" pos="0.079 -0.39 0.404" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_0_1_tape" type="box" pos="0.079 -0.39 0.5505" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_0_1_label" type="box" pos="0.163 -0.302 0.5505" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_1_1" type="box" pos="0.079 -0.39 0.894" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_1_1_tape" type="box" pos="0.079 -0.39 1.0205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_1_1_label" type="box" pos="0.163 -0.3152 1.0205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_1_2" type="box" pos="-0.079 0.43 0.939" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_1_2_tape" type="box" pos="-0.079 0.43 1.1105" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_1_2_label" type="box" pos="0.005 0.529 1.1105" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_1_3" type="box" pos="0.079 0.98 0.914" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_1_3_tape" type="box" pos="0.079 0.98 1.0605" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_1_3_label" type="box" pos="0.163 1.068 1.0605" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_2_0" type="box" pos="-0.079 -0.95 1.404" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_2_0_tape" type="box" pos="-0.079 -0.95 1.5305" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_2_0_label" type="box" pos="0.005 -0.8752 1.5305" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_2_1" type="box" pos="0.079 -0.39 1.449" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_2_1_tape" type="box" pos="0.079 -0.39 1.6205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_2_1_label" type="box" pos="0.163 -0.291 1.6205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_2_2" type="box" pos="-0.079 0.43 1.424" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_2_2_tape" type="box" pos="-0.079 0.43 1.5705" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_1_carton_2_2_label" type="box" pos="0.005 0.518 1.5705" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="rack_3_2" type="box" pos="2.1 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" group="3" />
+    <body name="rack_3_2_visuals" pos="2.1 2.45 0">
+      <geom name="rack_3_2_left_upright_-1" type="box" pos="0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_left_upright_1" type="box" pos="-0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_middle_upright_-1" type="box" pos="0.327 -2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_middle_upright_1" type="box" pos="-0.327 2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_right_upright_-1" type="box" pos="0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_right_upright_1" type="box" pos="-0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_beam_0_-1" type="box" pos="0.321 -1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_beam_0_1" type="box" pos="-0.321 1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_shelf_0" type="box" pos="0 0 0.246" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_beam_1_-1" type="box" pos="0.321 -1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_beam_1_1" type="box" pos="-0.321 1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_shelf_1" type="box" pos="0 0 0.756" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_beam_2_-1" type="box" pos="0.321 -1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_beam_2_1" type="box" pos="-0.321 1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_shelf_2" type="box" pos="0 0 1.266" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_0_2" type="box" pos="-0.079 0.43 0.429" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_0_2_tape" type="box" pos="-0.079 0.43 0.6005" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_0_2_label" type="box" pos="0.005 0.529 0.6005" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_0_3" type="box" pos="0.079 0.98 0.404" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_0_3_tape" type="box" pos="0.079 0.98 0.5505" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_0_3_label" type="box" pos="0.163 1.068 0.5505" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_0" type="box" pos="-0.079 -0.95 0.894" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_0_tape" type="box" pos="-0.079 -0.95 1.0205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_0_label" type="box" pos="0.005 -0.8752 1.0205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_1" type="box" pos="0.079 -0.39 0.939" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_1_tape" type="box" pos="0.079 -0.39 1.1105" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_1_label" type="box" pos="0.163 -0.291 1.1105" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_2" type="box" pos="-0.079 0.43 0.914" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_2_tape" type="box" pos="-0.079 0.43 1.0605" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_2_label" type="box" pos="0.005 0.518 1.0605" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_3" type="box" pos="0.079 0.98 0.894" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_3_tape" type="box" pos="0.079 0.98 1.0205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_1_3_label" type="box" pos="0.163 1.0548 1.0205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_2_0" type="box" pos="-0.079 -0.95 1.449" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_2_0_tape" type="box" pos="-0.079 -0.95 1.6205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_2_0_label" type="box" pos="0.005 -0.851 1.6205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_2_3" type="box" pos="0.079 0.98 1.449" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_2_3_tape" type="box" pos="0.079 0.98 1.6205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_3_2_carton_2_3_label" type="box" pos="0.163 1.079 1.6205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="rack_4_1" type="box" pos="4.65 -2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" group="3" />
+    <body name="rack_4_1_visuals" pos="4.65 -2.45 0">
+      <geom name="rack_4_1_left_upright_-1" type="box" pos="0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_left_upright_1" type="box" pos="-0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_middle_upright_-1" type="box" pos="0.327 -2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_middle_upright_1" type="box" pos="-0.327 2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_right_upright_-1" type="box" pos="0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_right_upright_1" type="box" pos="-0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_beam_0_-1" type="box" pos="0.321 -1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_beam_0_1" type="box" pos="-0.321 1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_shelf_0" type="box" pos="0 0 0.246" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_beam_1_-1" type="box" pos="0.321 -1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_beam_1_1" type="box" pos="-0.321 1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_shelf_1" type="box" pos="0 0 0.756" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_beam_2_-1" type="box" pos="0.321 -1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_beam_2_1" type="box" pos="-0.321 1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_shelf_2" type="box" pos="0 0 1.266" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_0_0" type="box" pos="-0.079 -0.95 0.404" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_0_0_tape" type="box" pos="-0.079 -0.95 0.5505" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_0_0_label" type="box" pos="0.005 -0.862 0.5505" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_0_3" type="box" pos="0.079 0.98 0.404" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_0_3_tape" type="box" pos="0.079 0.98 0.5505" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_0_3_label" type="box" pos="0.163 1.068 0.5505" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_0" type="box" pos="-0.079 -0.95 0.894" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_0_tape" type="box" pos="-0.079 -0.95 1.0205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_0_label" type="box" pos="0.005 -0.8752 1.0205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_1" type="box" pos="0.079 -0.39 0.939" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_1_tape" type="box" pos="0.079 -0.39 1.1105" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_1_label" type="box" pos="0.163 -0.291 1.1105" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_2" type="box" pos="-0.079 0.43 0.914" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_2_tape" type="box" pos="-0.079 0.43 1.0605" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_2_label" type="box" pos="0.005 0.518 1.0605" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_3" type="box" pos="0.079 0.98 0.894" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_3_tape" type="box" pos="0.079 0.98 1.0205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_1_3_label" type="box" pos="0.163 1.0548 1.0205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_2_0" type="box" pos="-0.079 -0.95 1.449" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_2_0_tape" type="box" pos="-0.079 -0.95 1.6205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_2_0_label" type="box" pos="0.005 -0.851 1.6205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_2_1" type="box" pos="0.079 -0.39 1.424" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_2_1_tape" type="box" pos="0.079 -0.39 1.5705" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_1_carton_2_1_label" type="box" pos="0.163 -0.302 1.5705" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="rack_4_2" type="box" pos="4.65 2.45 0.825" size="0.36 1.475 0.825" rgba="0.29 0.36 0.42 1" group="3" />
+    <body name="rack_4_2_visuals" pos="4.65 2.45 0">
+      <geom name="rack_4_2_left_upright_-1" type="box" pos="0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_left_upright_1" type="box" pos="-0.327 -1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_middle_upright_-1" type="box" pos="0.327 -2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_middle_upright_1" type="box" pos="-0.327 2.002298e-17 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_right_upright_-1" type="box" pos="0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_right_upright_1" type="box" pos="-0.327 1.441 0.825" size="0.034 0.033 0.825" quat="0.7071068 0 0 0.7071068" rgba="0.29 0.36 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_beam_0_-1" type="box" pos="0.321 -1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_beam_0_1" type="box" pos="-0.321 1.965558e-17 0.2" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_shelf_0" type="box" pos="0 0 0.246" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_beam_1_-1" type="box" pos="0.321 -1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_beam_1_1" type="box" pos="-0.321 1.965558e-17 0.71" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_shelf_1" type="box" pos="0 0 0.756" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_beam_2_-1" type="box" pos="0.321 -1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_beam_2_1" type="box" pos="-0.321 1.965558e-17 1.22" size="1.475 0.038 0.0375" quat="0.7071068 0 0 0.7071068" rgba="0.66 0.35 0.16 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_shelf_2" type="box" pos="0 0 1.266" size="1.435 0.295 0.0125" quat="0.7071068 0 0 0.7071068" rgba="0.48 0.45 0.4 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_0_1" type="box" pos="0.079 -0.39 0.429" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_0_1_tape" type="box" pos="0.079 -0.39 0.6005" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_0_1_label" type="box" pos="0.163 -0.291 0.6005" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_0_2" type="box" pos="-0.079 0.43 0.404" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_0_2_tape" type="box" pos="-0.079 0.43 0.5505" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_0_2_label" type="box" pos="0.005 0.518 0.5505" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_0_3" type="box" pos="0.079 0.98 0.384" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_0_3_tape" type="box" pos="0.079 0.98 0.5105" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_0_3_label" type="box" pos="0.163 1.0548 0.5105" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_1_0" type="box" pos="-0.079 -0.95 0.939" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_1_0_tape" type="box" pos="-0.079 -0.95 1.1105" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_1_0_label" type="box" pos="0.005 -0.851 1.1105" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_1_1" type="box" pos="0.079 -0.39 0.914" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_1_1_tape" type="box" pos="0.079 -0.39 1.0605" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_1_1_label" type="box" pos="0.163 -0.302 1.0605" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_1_2" type="box" pos="-0.079 0.43 0.894" size="0.17 0.2 0.125" quat="0.7071068 0 0 0.7071068" rgba="0.61 0.48 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_1_2_tape" type="box" pos="-0.079 0.43 1.0205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_1_2_label" type="box" pos="0.005 0.5048 1.0205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_2_2" type="box" pos="-0.079 0.43 1.449" size="0.225 0.2 0.17" quat="0.7071068 0 0 0.7071068" rgba="0.7 0.57 0.41 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_2_2_tape" type="box" pos="-0.079 0.43 1.6205" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_2_2_label" type="box" pos="0.005 0.529 1.6205" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_2_3" type="box" pos="0.079 0.98 1.424" size="0.2 0.2 0.145" quat="0.7071068 0 0 0.7071068" rgba="0.53 0.43 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_2_3_tape" type="box" pos="0.079 0.98 1.5705" size="0.0215 0.2 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="rack_4_2_carton_2_3_label" type="box" pos="0.163 1.068 1.5705" size="0.0475 0.036 0.0015" quat="0.7071068 0 0 0.7071068" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="loading_pallet_west" type="box" pos="-5.61 0.05 0.26" size="0.42 0.475 0.26" rgba="0.64 0.45 0.31 1" group="3" />
+    <body name="loading_pallet_west_visuals" pos="-5.61 0.05 0">
+      <geom name="loading_pallet_west_stringer_0" type="box" pos="-0.3528 0 0.051" size="0.055 0.475 0.051" quat="1 0 0 0" rgba="0.46 0.33 0.22 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_stringer_1" type="box" pos="0 0 0.051" size="0.055 0.475 0.051" quat="1 0 0 0" rgba="0.46 0.33 0.22 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_stringer_2" type="box" pos="0.3528 0 0.051" size="0.055 0.475 0.051" quat="1 0 0 0" rgba="0.46 0.33 0.22 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_deck_board_0" type="box" pos="0 -0.38 0.121" size="0.42 0.076 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_deck_board_1" type="box" pos="0 -0.19 0.121" size="0.42 0.076 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_deck_board_2" type="box" pos="0 0 0.121" size="0.42 0.076 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_deck_board_3" type="box" pos="0 0.19 0.121" size="0.42 0.076 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_deck_board_4" type="box" pos="0 0.38 0.121" size="0.42 0.076 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_load_0" type="box" pos="-0.2016 -0.03 0.33" size="0.1869 0.3895 0.19" quat="1 0 0 0" rgba="0.56 0.43 0.29 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_load_0_tape" type="box" pos="-0.2016 -0.03 0.5215" size="0.0215 0.3895 0.0015" quat="1 0 0 0" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_load_0_label" type="box" pos="-0.119364 -0.19359 0.5215" size="0.0475 0.036 0.0015" quat="1 0 0 0" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_load_1" type="box" pos="0.2016 -0.03 0.3" size="0.1869 0.3895 0.16" quat="1 0 0 0" rgba="0.64 0.51 0.36 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_load_1_tape" type="box" pos="0.2016 -0.03 0.4615" size="0.0215 0.3895 0.0015" quat="1 0 0 0" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_west_load_1_label" type="box" pos="0.283836 -0.19359 0.4615" size="0.0475 0.036 0.0015" quat="1 0 0 0" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="loading_pallet_east" type="box" pos="5.69 3.5 0.34" size="0.4 0.55 0.34" rgba="0.64 0.45 0.31 1" group="3" />
+    <body name="loading_pallet_east_visuals" pos="5.69 3.5 0">
+      <geom name="loading_pallet_east_stringer_0" type="box" pos="-0.336 0 0.051" size="0.055 0.55 0.051" quat="1 0 0 0" rgba="0.46 0.33 0.22 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_stringer_1" type="box" pos="0 0 0.051" size="0.055 0.55 0.051" quat="1 0 0 0" rgba="0.46 0.33 0.22 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_stringer_2" type="box" pos="0.336 0 0.051" size="0.055 0.55 0.051" quat="1 0 0 0" rgba="0.46 0.33 0.22 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_deck_board_0" type="box" pos="0 -0.44 0.121" size="0.4 0.088 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_deck_board_1" type="box" pos="0 -0.22 0.121" size="0.4 0.088 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_deck_board_2" type="box" pos="0 0 0.121" size="0.4 0.088 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_deck_board_3" type="box" pos="0 0.22 0.121" size="0.4 0.088 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_deck_board_4" type="box" pos="0 0.44 0.121" size="0.4 0.088 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_load_0" type="box" pos="-0.192 -0.03 0.41" size="0.178 0.451 0.27" quat="1 0 0 0" rgba="0.56 0.43 0.29 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_load_0_tape" type="box" pos="-0.192 -0.03 0.6815" size="0.0215 0.451 0.0015" quat="1 0 0 0" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_load_0_label" type="box" pos="-0.11368 -0.21942 0.6815" size="0.0475 0.036 0.0015" quat="1 0 0 0" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_load_1" type="box" pos="0.192 -0.03 0.38" size="0.178 0.451 0.24" quat="1 0 0 0" rgba="0.64 0.51 0.36 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_load_1_tape" type="box" pos="0.192 -0.03 0.6215" size="0.0215 0.451 0.0015" quat="1 0 0 0" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="loading_pallet_east_load_1_label" type="box" pos="0.27032 -0.21942 0.6215" size="0.0475 0.036 0.0015" quat="1 0 0 0" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="outbound_crates" type="box" pos="0.76 -4.4 0.39" size="0.54 0.44 0.39" rgba="0.64 0.45 0.31 1" group="3" />
+    <body name="outbound_crates_visuals" pos="0.76 -4.4 0">
+      <geom name="outbound_crates_stringer_0" type="box" pos="-0.4536 0 0.051" size="0.055 0.44 0.051" quat="1 0 0 0" rgba="0.46 0.33 0.22 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_stringer_1" type="box" pos="0 0 0.051" size="0.055 0.44 0.051" quat="1 0 0 0" rgba="0.46 0.33 0.22 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_stringer_2" type="box" pos="0.4536 0 0.051" size="0.055 0.44 0.051" quat="1 0 0 0" rgba="0.46 0.33 0.22 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_deck_board_0" type="box" pos="0 -0.352 0.121" size="0.54 0.0704 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_deck_board_1" type="box" pos="0 -0.176 0.121" size="0.54 0.0704 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_deck_board_2" type="box" pos="0 0 0.121" size="0.54 0.0704 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_deck_board_3" type="box" pos="0 0.176 0.121" size="0.54 0.0704 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_deck_board_4" type="box" pos="0 0.352 0.121" size="0.54 0.0704 0.019" quat="1 0 0 0" rgba="0.64 0.45 0.31 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_load_0" type="box" pos="-0.2592 -0.03 0.46" size="0.2403 0.3608 0.32" quat="1 0 0 0" rgba="0.56 0.43 0.29 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_load_0_tape" type="box" pos="-0.2592 -0.03 0.7815" size="0.0215 0.3608 0.0015" quat="1 0 0 0" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_load_0_label" type="box" pos="-0.153468 -0.181536 0.7815" size="0.0475 0.036 0.0015" quat="1 0 0 0" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_load_1" type="box" pos="0.2592 -0.03 0.43" size="0.2403 0.3608 0.29" quat="1 0 0 0" rgba="0.64 0.51 0.36 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_load_1_tape" type="box" pos="0.2592 -0.03 0.7215" size="0.0215 0.3608 0.0015" quat="1 0 0 0" rgba="0.72 0.62 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="outbound_crates_load_1_label" type="box" pos="0.364932 -0.181536 0.7215" size="0.0475 0.036 0.0015" quat="1 0 0 0" rgba="0.78 0.78 0.71 1" group="2" contype="0" conaffinity="0" />
+    </body>
   </worldbody>
 </mujoco>

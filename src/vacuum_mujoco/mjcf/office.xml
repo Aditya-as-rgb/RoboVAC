@@ -1,20 +1,200 @@
 <mujoco model="RoboVAC office">
   <worldbody>
-    <light name="room_light" pos="0 0 8" dir="0.2 0.1 -1" directional="true" ambient=".42 .40 .38" diffuse=".65 .65 .62" />
+    <light name="room_light" pos="0 0 8" dir="0.2 0.1 -1" directional="true" ambient=".34 .32 .30" diffuse=".49 .49 .47" specular=".08 .08 .08" />
     <geom name="floor" type="plane" size="5 4.3 0.1" rgba="0.42 0.47 0.45 1" />
-    <geom name="wall_west" type="box" pos="-4.5 0 1" size="0.06 3.86 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="wall_east" type="box" pos="4.5 0 1" size="0.06 3.86 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="wall_south" type="box" pos="0 -3.8 1" size="4.5 0.06 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="wall_north" type="box" pos="0 3.8 1" size="4.5 0.06 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="north_partition" type="box" pos="-0.3 2.52 0.69" size="0.06 1.225 0.69" rgba="0.37 0.49 0.56 1" />
-    <geom name="east_partition" type="box" pos="2.12 -1.34 0.69" size="0.06 0.825 0.69" rgba="0.37 0.49 0.56 1" />
-    <geom name="south_partition" type="box" pos="0.72 -2.1 0.69" size="1.345 0.06 0.69" rgba="0.37 0.49 0.56 1" />
-    <geom name="west_desk" type="box" pos="-3.58 1.87 0.38" size="0.76 0.37 0.38" rgba="0.66 0.47 0.33 1" />
-    <geom name="west_chair" type="box" pos="-3.5 0.83 0.29" size="0.275 0.275 0.29" rgba="0.37 0.49 0.56 1" />
-    <geom name="north_desk" type="box" pos="1.02 3.23 0.38" size="0.8 0.35 0.38" rgba="0.66 0.47 0.33 1" />
-    <geom name="north_chair" type="box" pos="1.02 2.23 0.29" size="0.27 0.27 0.29" rgba="0.37 0.49 0.56 1" />
-    <geom name="east_desk" type="box" pos="3.97 1.21 0.38" size="0.36 0.9 0.38" rgba="0.66 0.47 0.33 1" />
-    <geom name="filing_cabinet" type="box" pos="3.87 -2.89 0.61" size="0.425 0.6 0.61" rgba="0.48 0.52 0.55 1" />
-    <geom name="south_desk" type="box" pos="-1.8 -3.25 0.38" size="0.775 0.355 0.38" rgba="0.66 0.47 0.33 1" />
+    <body name="floor_visuals">
+      <geom name="floor_floor_seam_x_-9" type="box" pos="-4.5 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-8" type="box" pos="-4 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-7" type="box" pos="-3.5 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-6" type="box" pos="-3 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-5" type="box" pos="-2.5 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-4" type="box" pos="-2 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-3" type="box" pos="-1.5 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-2" type="box" pos="-1 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-1" type="box" pos="-0.5 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_0" type="box" pos="0 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_1" type="box" pos="0.5 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_2" type="box" pos="1 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_3" type="box" pos="1.5 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_4" type="box" pos="2 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_5" type="box" pos="2.5 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_6" type="box" pos="3 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_7" type="box" pos="3.5 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_8" type="box" pos="4 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_9" type="box" pos="4.5 0 0.002" size="0.0045 3.8 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_-7" type="box" pos="0 -3.5 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_-6" type="box" pos="0 -3 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_-5" type="box" pos="0 -2.5 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_-4" type="box" pos="0 -2 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_-3" type="box" pos="0 -1.5 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_-2" type="box" pos="0 -1 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_-1" type="box" pos="0 -0.5 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_0" type="box" pos="0 0 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_1" type="box" pos="0 0.5 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_2" type="box" pos="0 1 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_3" type="box" pos="0 1.5 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_4" type="box" pos="0 2 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_5" type="box" pos="0 2.5 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_6" type="box" pos="0 3 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_7" type="box" pos="0 3.5 0.002" size="4.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.396 0.445 0.429 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="wall_west" type="box" pos="-4.5 0 1" size="0.06 3.86 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="wall_east" type="box" pos="4.5 0 1" size="0.06 3.86 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="wall_south" type="box" pos="0 -3.8 1" size="4.5 0.06 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="wall_north" type="box" pos="0 3.8 1" size="4.5 0.06 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="north_partition" type="box" pos="-0.3 2.52 0.69" size="0.06 1.225 0.69" rgba="0.37 0.49 0.56 1" group="3" />
+    <body name="north_partition_visuals" pos="-0.3 2.52 0">
+      <geom name="north_partition_fabric_panel" type="box" pos="0 0 0.73" size="1.195 0.0475 0.65" quat="0.7071068 0 0 0.7071068" rgba="0.37 0.49 0.56 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_partition_upright_-1" type="box" pos="-7.372374e-17 -1.204 0.69" size="0.021 0.06 0.69" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_partition_upright_1" type="box" pos="7.372374e-17 1.204 0.69" size="0.021 0.06 0.69" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_partition_top_rail" type="box" pos="0 0 1.358" size="1.225 0.06 0.022" quat="0.7071068 0 0 0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_partition_base_channel" type="box" pos="0 0 0.045" size="1.225 0.06 0.045" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="east_partition" type="box" pos="2.12 -1.34 0.69" size="0.06 0.825 0.69" rgba="0.37 0.49 0.56 1" group="3" />
+    <body name="east_partition_visuals" pos="2.12 -1.34 0">
+      <geom name="east_partition_fabric_panel" type="box" pos="0 0 0.73" size="0.795 0.0475 0.65" quat="0.7071068 0 0 0.7071068" rgba="0.37 0.49 0.56 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_partition_upright_-1" type="box" pos="-4.92308e-17 -0.804 0.69" size="0.021 0.06 0.69" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_partition_upright_1" type="box" pos="4.92308e-17 0.804 0.69" size="0.021 0.06 0.69" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_partition_top_rail" type="box" pos="0 0 1.358" size="0.825 0.06 0.022" quat="0.7071068 0 0 0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_partition_base_channel" type="box" pos="0 0 0.045" size="0.825 0.06 0.045" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="south_partition" type="box" pos="0.72 -2.1 0.69" size="1.345 0.06 0.69" rgba="0.37 0.49 0.56 1" group="3" />
+    <body name="south_partition_visuals" pos="0.72 -2.1 0">
+      <geom name="south_partition_fabric_panel" type="box" pos="0 0 0.73" size="1.315 0.0475 0.65" quat="1 0 0 0" rgba="0.37 0.49 0.56 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_partition_upright_-1" type="box" pos="-1.324 0 0.69" size="0.021 0.06 0.69" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_partition_upright_1" type="box" pos="1.324 0 0.69" size="0.021 0.06 0.69" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_partition_top_rail" type="box" pos="0 0 1.358" size="1.345 0.06 0.022" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_partition_base_channel" type="box" pos="0 0 0.045" size="1.345 0.06 0.045" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="west_desk" type="box" pos="-3.58 1.87 0.38" size="0.76 0.37 0.38" rgba="0.66 0.47 0.33 1" group="3" />
+    <body name="west_desk_visuals" pos="-3.58 1.87 0">
+      <geom name="west_desk_work_surface" type="box" pos="0 0 0.741" size="0.76 0.37 0.019" quat="1 0 0 0" rgba="0.66 0.47 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_leg_-1_-1" type="box" pos="-0.681 -0.287 0.361" size="0.022 0.022 0.361" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_leg_-1_1" type="box" pos="-0.681 0.287 0.361" size="0.022 0.022 0.361" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_side_rail_-1" type="box" pos="-0.681 0 0.695" size="0.022 0.31 0.018" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_leg_1_-1" type="box" pos="0.681 -0.287 0.361" size="0.022 0.022 0.361" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_leg_1_1" type="box" pos="0.681 0.287 0.361" size="0.022 0.022 0.361" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_side_rail_1" type="box" pos="0.681 0 0.695" size="0.022 0.31 0.018" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_monitor_foot" type="box" pos="0.08 0.09 0.769" size="0.11 0.08 0.009" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_monitor_stand" type="box" pos="0.08 0.132 0.88" size="0.0225 0.015 0.11" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_monitor_frame" type="box" pos="0.08 0.118 1.02" size="0.26 0.022 0.15" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_monitor_display" type="box" pos="0.08 0.095 1.03" size="0.243 0.002 0.133" quat="1 0 0 0" rgba="0.21 0.27 0.3 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_keyboard" type="box" pos="0.06 -0.12 0.77" size="0.195 0.0675 0.01" quat="1 0 0 0" rgba="0.25 0.26 0.26 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_notebook" type="box" pos="-0.48 -0.05 0.771" size="0.095 0.115 0.011" quat="0.9982005 0 0 0.05996401" rgba="0.55 0.64 0.65 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_desk_desk_cup" type="cylinder" pos="0.54 0.16 0.806" size="0.036 0.046" quat="1 0 0 0" rgba="0.65 0.68 0.63 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="west_chair" type="box" pos="-3.5 0.83 0.29" size="0.275 0.275 0.29" rgba="0.37 0.49 0.56 1" group="3" />
+    <body name="west_chair_visuals" pos="-3.5 0.83 0">
+      <geom name="west_chair_gas_lift" type="cylinder" pos="-0 0 0.225" size="0.025 0.175" quat="6.123234e-17 0 0 1" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_base_spoke_0" type="box" pos="-0.107 1.310372e-17 0.075" size="0.11 0.016 0.0165" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_caster_0" type="cylinder" pos="-0.22 2.694223e-17 0.029" size="0.027 0.029" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_base_spoke_1" type="box" pos="-0.03306482 -0.101763 0.075" size="0.11 0.016 0.0165" quat="-0.5877853 0 0 0.809017" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_caster_1" type="cylinder" pos="-0.06798374 -0.2092324 0.029" size="0.027 0.029" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_base_spoke_2" type="box" pos="0.08656482 -0.06289302 0.075" size="0.11 0.016 0.0165" quat="-0.9510565 0 0 0.309017" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_caster_2" type="cylinder" pos="0.1779837 -0.1293128 0.029" size="0.027 0.029" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_base_spoke_3" type="box" pos="0.08656482 0.06289302 0.075" size="0.11 0.016 0.0165" quat="-0.9510565 0 0 -0.309017" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_caster_3" type="cylinder" pos="0.1779837 0.1293128 0.029" size="0.027 0.029" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_base_spoke_4" type="box" pos="-0.03306482 0.101763 0.075" size="0.11 0.016 0.0165" quat="-0.5877853 0 0 -0.809017" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_caster_4" type="cylinder" pos="-0.06798374 0.2092324 0.029" size="0.027 0.029" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_seat_shell" type="box" pos="-0 0 0.408" size="0.22 0.21 0.0225" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_seat_cushion" type="box" pos="1.714506e-18 0.014 0.45" size="0.21 0.2 0.03" quat="6.123234e-17 0 0 1" rgba="0.26 0.36 0.39 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_back_support" type="box" pos="-2.363568e-17 -0.193 0.56" size="0.03 0.022 0.155" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_backrest_frame" type="box" pos="-2.522772e-17 -0.206 0.71" size="0.207 0.0275 0.18" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_backrest_pad" type="box" pos="-2.057407e-17 -0.168 0.71" size="0.19 0.023 0.1625" quat="6.123234e-17 0 0 1" rgba="0.26 0.36 0.39 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_arm_support_-1" type="box" pos="0.237 -0.09 0.518" size="0.013 0.014 0.085" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_armrest_-1" type="box" pos="0.237 -0.013 0.611" size="0.0235 0.11 0.0165" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_arm_support_1" type="box" pos="-0.237 -0.09 0.518" size="0.013 0.014 0.085" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_chair_armrest_1" type="box" pos="-0.237 -0.013 0.611" size="0.0235 0.11 0.0165" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="north_desk" type="box" pos="1.02 3.23 0.38" size="0.8 0.35 0.38" rgba="0.66 0.47 0.33 1" group="3" />
+    <body name="north_desk_visuals" pos="1.02 3.23 0">
+      <geom name="north_desk_work_surface" type="box" pos="0 0 0.741" size="0.8 0.35 0.019" quat="1 0 0 0" rgba="0.66 0.47 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_leg_-1_-1" type="box" pos="-0.721 -0.267 0.361" size="0.022 0.022 0.361" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_leg_-1_1" type="box" pos="-0.721 0.267 0.361" size="0.022 0.022 0.361" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_side_rail_-1" type="box" pos="-0.721 0 0.695" size="0.022 0.29 0.018" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_leg_1_-1" type="box" pos="0.721 -0.267 0.361" size="0.022 0.022 0.361" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_leg_1_1" type="box" pos="0.721 0.267 0.361" size="0.022 0.022 0.361" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_side_rail_1" type="box" pos="0.721 0 0.695" size="0.022 0.29 0.018" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_monitor_foot" type="box" pos="0.08 0.09 0.769" size="0.11 0.08 0.009" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_monitor_stand" type="box" pos="0.08 0.132 0.88" size="0.0225 0.015 0.11" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_monitor_frame" type="box" pos="0.08 0.118 1.02" size="0.26 0.022 0.15" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_monitor_display" type="box" pos="0.08 0.095 1.03" size="0.243 0.002 0.133" quat="1 0 0 0" rgba="0.21 0.27 0.3 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_keyboard" type="box" pos="0.06 -0.12 0.77" size="0.195 0.0675 0.01" quat="1 0 0 0" rgba="0.25 0.26 0.26 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_notebook" type="box" pos="-0.48 -0.05 0.771" size="0.095 0.115 0.011" quat="0.9982005 0 0 0.05996401" rgba="0.55 0.64 0.65 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_desk_desk_cup" type="cylinder" pos="0.54 0.16 0.806" size="0.036 0.046" quat="1 0 0 0" rgba="0.65 0.68 0.63 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="north_chair" type="box" pos="1.02 2.23 0.29" size="0.27 0.27 0.29" rgba="0.37 0.49 0.56 1" group="3" />
+    <body name="north_chair_visuals" pos="1.02 2.23 0">
+      <geom name="north_chair_gas_lift" type="cylinder" pos="-0 0 0.225" size="0.025 0.175" quat="6.123234e-17 0 0 1" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_base_spoke_0" type="box" pos="-0.107 1.310372e-17 0.075" size="0.11 0.016 0.0165" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_caster_0" type="cylinder" pos="-0.22 2.694223e-17 0.029" size="0.027 0.029" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_base_spoke_1" type="box" pos="-0.03306482 -0.101763 0.075" size="0.11 0.016 0.0165" quat="-0.5877853 0 0 0.809017" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_caster_1" type="cylinder" pos="-0.06798374 -0.2092324 0.029" size="0.027 0.029" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_base_spoke_2" type="box" pos="0.08656482 -0.06289302 0.075" size="0.11 0.016 0.0165" quat="-0.9510565 0 0 0.309017" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_caster_2" type="cylinder" pos="0.1779837 -0.1293128 0.029" size="0.027 0.029" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_base_spoke_3" type="box" pos="0.08656482 0.06289302 0.075" size="0.11 0.016 0.0165" quat="-0.9510565 0 0 -0.309017" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_caster_3" type="cylinder" pos="0.1779837 0.1293128 0.029" size="0.027 0.029" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_base_spoke_4" type="box" pos="-0.03306482 0.101763 0.075" size="0.11 0.016 0.0165" quat="-0.5877853 0 0 -0.809017" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_caster_4" type="cylinder" pos="-0.06798374 0.2092324 0.029" size="0.027 0.029" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_seat_shell" type="box" pos="-0 0 0.408" size="0.22 0.21 0.0225" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_seat_cushion" type="box" pos="1.714506e-18 0.014 0.45" size="0.21 0.2 0.03" quat="6.123234e-17 0 0 1" rgba="0.26 0.36 0.39 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_back_support" type="box" pos="-2.363568e-17 -0.193 0.56" size="0.03 0.022 0.155" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_backrest_frame" type="box" pos="-2.522772e-17 -0.206 0.71" size="0.207 0.0275 0.18" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_backrest_pad" type="box" pos="-2.057407e-17 -0.168 0.71" size="0.19 0.023 0.1625" quat="6.123234e-17 0 0 1" rgba="0.26 0.36 0.39 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_arm_support_-1" type="box" pos="0.237 -0.09 0.518" size="0.013 0.014 0.085" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_armrest_-1" type="box" pos="0.237 -0.013 0.611" size="0.0235 0.11 0.0165" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_arm_support_1" type="box" pos="-0.237 -0.09 0.518" size="0.013 0.014 0.085" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_chair_armrest_1" type="box" pos="-0.237 -0.013 0.611" size="0.0235 0.11 0.0165" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="east_desk" type="box" pos="3.97 1.21 0.38" size="0.36 0.9 0.38" rgba="0.66 0.47 0.33 1" group="3" />
+    <body name="east_desk_visuals" pos="3.97 1.21 0">
+      <geom name="east_desk_work_surface" type="box" pos="0 0 0.741" size="0.9 0.36 0.019" quat="0.7071068 0 0 -0.7071068" rgba="0.66 0.47 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_leg_-1_-1" type="box" pos="-0.277 0.821 0.361" size="0.022 0.022 0.361" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_leg_-1_1" type="box" pos="0.277 0.821 0.361" size="0.022 0.022 0.361" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_side_rail_-1" type="box" pos="-5.027175e-17 0.821 0.695" size="0.022 0.3 0.018" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_leg_1_-1" type="box" pos="-0.277 -0.821 0.361" size="0.022 0.022 0.361" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_leg_1_1" type="box" pos="0.277 -0.821 0.361" size="0.022 0.022 0.361" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_side_rail_1" type="box" pos="5.027175e-17 -0.821 0.695" size="0.022 0.3 0.018" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_monitor_foot" type="box" pos="0.09 -0.08 0.769" size="0.11 0.08 0.009" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_monitor_stand" type="box" pos="0.132 -0.08 0.88" size="0.0225 0.015 0.11" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_monitor_frame" type="box" pos="0.118 -0.08 1.02" size="0.26 0.022 0.15" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_monitor_display" type="box" pos="0.095 -0.08 1.03" size="0.243 0.002 0.133" quat="0.7071068 0 0 -0.7071068" rgba="0.21 0.27 0.3 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_keyboard" type="box" pos="-0.12 -0.06 0.77" size="0.195 0.0675 0.01" quat="0.7071068 0 0 -0.7071068" rgba="0.25 0.26 0.26 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_notebook" type="box" pos="-0.05 0.48 0.771" size="0.095 0.115 0.011" quat="0.7482353 0 0 -0.6634334" rgba="0.55 0.64 0.65 1" group="2" contype="0" conaffinity="0" />
+      <geom name="east_desk_desk_cup" type="cylinder" pos="0.16 -0.54 0.806" size="0.036 0.046" quat="0.7071068 0 0 -0.7071068" rgba="0.65 0.68 0.63 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="filing_cabinet" type="box" pos="3.87 -2.89 0.61" size="0.425 0.6 0.61" rgba="0.48 0.52 0.55 1" group="3" />
+    <body name="filing_cabinet_visuals" pos="3.87 -2.89 0">
+      <geom name="filing_cabinet_steel_case" type="box" pos="0.018 1.102182e-18 0.61" size="0.6 0.407 0.61" quat="0.7071068 0 0 -0.7071068" rgba="0.48 0.52 0.55 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_drawer_0" type="box" pos="-0.403 -2.467663e-17 0.17" size="0.576 0.0125 0.14" quat="0.7071068 0 0 -0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_drawer_pull_0" type="box" pos="-0.418 -2.559512e-17 0.206" size="0.08 0.009 0.0145" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_label_holder_0" type="box" pos="-0.418 -0.24 0.215" size="0.035 0.004 0.019" quat="0.7071068 0 0 -0.7071068" rgba="0.84 0.82 0.76 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_drawer_1" type="box" pos="-0.403 -2.467663e-17 0.462" size="0.576 0.0125 0.14" quat="0.7071068 0 0 -0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_drawer_pull_1" type="box" pos="-0.418 -2.559512e-17 0.498" size="0.08 0.009 0.0145" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_label_holder_1" type="box" pos="-0.418 -0.24 0.507" size="0.035 0.004 0.019" quat="0.7071068 0 0 -0.7071068" rgba="0.84 0.82 0.76 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_drawer_2" type="box" pos="-0.403 -2.467663e-17 0.754" size="0.576 0.0125 0.14" quat="0.7071068 0 0 -0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_drawer_pull_2" type="box" pos="-0.418 -2.559512e-17 0.79" size="0.08 0.009 0.0145" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_label_holder_2" type="box" pos="-0.418 -0.24 0.799" size="0.035 0.004 0.019" quat="0.7071068 0 0 -0.7071068" rgba="0.84 0.82 0.76 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_drawer_3" type="box" pos="-0.403 -2.467663e-17 1.046" size="0.576 0.0125 0.14" quat="0.7071068 0 0 -0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_drawer_pull_3" type="box" pos="-0.418 -2.559512e-17 1.082" size="0.08 0.009 0.0145" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="filing_cabinet_label_holder_3" type="box" pos="-0.418 -0.24 1.091" size="0.035 0.004 0.019" quat="0.7071068 0 0 -0.7071068" rgba="0.84 0.82 0.76 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="south_desk" type="box" pos="-1.8 -3.25 0.38" size="0.775 0.355 0.38" rgba="0.66 0.47 0.33 1" group="3" />
+    <body name="south_desk_visuals" pos="-1.8 -3.25 0">
+      <geom name="south_desk_work_surface" type="box" pos="-0 0 0.741" size="0.775 0.355 0.019" quat="6.123234e-17 0 0 1" rgba="0.66 0.47 0.33 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_leg_-1_-1" type="box" pos="0.696 0.272 0.361" size="0.022 0.022 0.361" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_leg_-1_1" type="box" pos="0.696 -0.272 0.361" size="0.022 0.022 0.361" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_side_rail_-1" type="box" pos="0.696 -8.523542e-17 0.695" size="0.022 0.295 0.018" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_leg_1_-1" type="box" pos="-0.696 0.272 0.361" size="0.022 0.022 0.361" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_leg_1_1" type="box" pos="-0.696 -0.272 0.361" size="0.022 0.022 0.361" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_side_rail_1" type="box" pos="-0.696 8.523542e-17 0.695" size="0.022 0.295 0.018" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_monitor_foot" type="box" pos="-0.08 -0.09 0.769" size="0.11 0.08 0.009" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_monitor_stand" type="box" pos="-0.08 -0.132 0.88" size="0.0225 0.015 0.11" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_monitor_frame" type="box" pos="-0.08 -0.118 1.02" size="0.26 0.022 0.15" quat="6.123234e-17 0 0 1" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_monitor_display" type="box" pos="-0.08 -0.095 1.03" size="0.243 0.002 0.133" quat="6.123234e-17 0 0 1" rgba="0.21 0.27 0.3 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_keyboard" type="box" pos="-0.06 0.12 0.77" size="0.195 0.0675 0.01" quat="6.123234e-17 0 0 1" rgba="0.25 0.26 0.26 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_notebook" type="box" pos="0.48 0.05 0.771" size="0.095 0.115 0.011" quat="-0.05996401 0 0 0.9982005" rgba="0.55 0.64 0.65 1" group="2" contype="0" conaffinity="0" />
+      <geom name="south_desk_desk_cup" type="cylinder" pos="-0.54 -0.16 0.806" size="0.036 0.046" quat="6.123234e-17 0 0 1" rgba="0.65 0.68 0.63 1" group="2" contype="0" conaffinity="0" />
+    </body>
   </worldbody>
 </mujoco>

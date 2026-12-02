@@ -34,6 +34,7 @@ def test_builtin_environment_map_matches_both_scenes_and_supports_dirt(tmp_path,
 
     assert world.get('name') == 'default'
     assert fmap.free[fmap.world_to_cell(*SPAWN)]
+    assert not fmap.free[0, 0]
     assert len(result['patches']) == count
     assert all(fmap.free[fmap.world_to_cell(patch['x'], patch['y'])]
                for patch in result['patches'])
@@ -48,6 +49,16 @@ def test_builtin_environment_map_matches_both_scenes_and_supports_dirt(tmp_path,
         assert tuple(map(float, geom.get('pos').split())) == pytest.approx(sdf_pose)
         assert tuple(2 * float(value) for value in geom.get('size').split()) == pytest.approx(sdf_size)
         assert fmap.blocked[fmap.world_to_cell(*sdf_pose[:2])]
+        if name.startswith('wall_'):
+            continue
+        assert geom.get('group') == '3'
+        sdf_visuals = model.findall('link/visual')
+        mjcf_visuals = scene.findall(f"body[@name='{name}_visuals']/geom")
+        assert len(sdf_visuals) == len(mjcf_visuals) > 1
+        for visual, detail in zip(sdf_visuals, mjcf_visuals):
+            assert detail.get('name') == f"{name}_{visual.get('name')}"
+            assert detail.get('group') == '2'
+            assert detail.get('contype') == detail.get('conaffinity') == '0'
 
 
 def write_map(tmp_path, grid, res=0.05, origin=(0.0, 0.0)):

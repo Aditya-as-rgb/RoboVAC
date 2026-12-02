@@ -215,8 +215,8 @@ private:
     msg.ranges.reserve(rays);
     const auto * origin = data->site_xpos + 3 * scan_site_;
     const auto * rotation = data->site_xmat + 9 * scan_site_;
-    // World collision group only. Exclude robot, rug and visual-only dirt.
-    const mjtByte groups[mjNGROUP] = {1, 0, 0, 0, 0, 0};
+    // Include world collision geometry and hidden furniture collision boxes.
+    const mjtByte groups[mjNGROUP] = {1, 0, 0, 1, 0, 0};
     for (int i = 0; i < rays; ++i) {
       const double angle = i * msg.angle_increment;
       const mjtNum local[3] = {std::cos(angle), std::sin(angle), 0.};

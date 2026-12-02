@@ -1,15 +1,129 @@
 <mujoco model="RoboVAC kitchen">
   <worldbody>
-    <light name="room_light" pos="0 0 8" dir="0.2 0.1 -1" directional="true" ambient=".42 .40 .38" diffuse=".65 .65 .62" />
+    <light name="room_light" pos="0 0 8" dir="0.2 0.1 -1" directional="true" ambient=".34 .32 .30" diffuse=".49 .49 .47" specular=".08 .08 .08" />
     <geom name="floor" type="plane" size="4 3.2 0.1" rgba="0.7 0.64 0.54 1" />
-    <geom name="wall_west" type="box" pos="-3.5 0 1" size="0.06 2.76 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="wall_east" type="box" pos="3.5 0 1" size="0.06 2.76 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="wall_south" type="box" pos="0 -2.7 1" size="3.5 0.06 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="wall_north" type="box" pos="0 2.7 1" size="3.5 0.06 1" rgba="0.72 0.74 0.73 1" />
-    <geom name="north_counter" type="box" pos="-0.45 2.32 0.46" size="2.35 0.325 0.46" rgba="0.26 0.43 0.42 1" />
-    <geom name="west_counter" type="box" pos="-3.12 1.01 0.46" size="0.325 1.625 0.46" rgba="0.26 0.43 0.42 1" />
-    <geom name="refrigerator" type="box" pos="2.78 2.23 0.925" size="0.43 0.41 0.925" rgba="0.48 0.52 0.55 1" />
-    <geom name="island" type="box" pos="0.48 0.27 0.45" size="0.95 0.475 0.45" rgba="0.76 0.73 0.64 1" />
-    <geom name="pantry" type="box" pos="2.98 -1.82 0.95" size="0.425 0.56 0.95" rgba="0.26 0.43 0.42 1" />
+    <body name="floor_visuals">
+      <geom name="floor_floor_seam_x_-5" type="box" pos="-3 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-4" type="box" pos="-2.4 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-3" type="box" pos="-1.8 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-2" type="box" pos="-1.2 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_-1" type="box" pos="-0.6 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_0" type="box" pos="0 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_1" type="box" pos="0.6 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_2" type="box" pos="1.2 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_3" type="box" pos="1.8 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_4" type="box" pos="2.4 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_x_5" type="box" pos="3 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_-4" type="box" pos="0 -2.4 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_-3" type="box" pos="0 -1.8 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_-2" type="box" pos="0 -1.2 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_-1" type="box" pos="0 -0.6 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_0" type="box" pos="0 0 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_1" type="box" pos="0 0.6 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_2" type="box" pos="0 1.2 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_3" type="box" pos="0 1.8 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+      <geom name="floor_floor_seam_y_4" type="box" pos="0 2.4 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="wall_west" type="box" pos="-3.5 0 1" size="0.06 2.76 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="wall_east" type="box" pos="3.5 0 1" size="0.06 2.76 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="wall_south" type="box" pos="0 -2.7 1" size="3.5 0.06 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="wall_north" type="box" pos="0 2.7 1" size="3.5 0.06 1" rgba="0.72 0.74 0.73 1" group="0" />
+    <geom name="north_counter" type="box" pos="-0.45 2.32 0.46" size="2.35 0.325 0.46" rgba="0.26 0.43 0.42 1" group="3" />
+    <body name="north_counter_visuals" pos="-0.45 2.32 0">
+      <geom name="north_counter_recessed_toe_kick" type="box" pos="0 0.025 0.05" size="2.32 0.265 0.05" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_cabinet_cases" type="box" pos="0 0.013 0.4875" size="2.3325 0.295 0.3875" quat="1 0 0 0" rgba="0.1872 0.3096 0.3024 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_door_0" type="box" pos="-2.03875 -0.292 0.4875" size="0.28525 0.011 0.3805" quat="1 0 0 0" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_pull_0" type="box" pos="-2.03875 -0.312 0.78" size="0.07 0.009 0.008" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_door_1" type="box" pos="-1.45625 -0.292 0.4875" size="0.28525 0.011 0.3805" quat="1 0 0 0" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_pull_1" type="box" pos="-1.45625 -0.312 0.78" size="0.07 0.009 0.008" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_door_2" type="box" pos="-0.87375 -0.292 0.4875" size="0.28525 0.011 0.3805" quat="1 0 0 0" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_pull_2" type="box" pos="-0.87375 -0.312 0.78" size="0.07 0.009 0.008" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_door_3" type="box" pos="-0.29125 -0.292 0.4875" size="0.28525 0.011 0.3805" quat="1 0 0 0" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_pull_3" type="box" pos="-0.29125 -0.312 0.78" size="0.07 0.009 0.008" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_door_4" type="box" pos="0.29125 -0.292 0.4875" size="0.28525 0.011 0.3805" quat="1 0 0 0" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_pull_4" type="box" pos="0.29125 -0.312 0.78" size="0.07 0.009 0.008" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_door_5" type="box" pos="0.87375 -0.292 0.4875" size="0.28525 0.011 0.3805" quat="1 0 0 0" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_pull_5" type="box" pos="0.87375 -0.312 0.78" size="0.07 0.009 0.008" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_door_6" type="box" pos="1.45625 -0.292 0.4875" size="0.28525 0.011 0.3805" quat="1 0 0 0" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_pull_6" type="box" pos="1.45625 -0.312 0.78" size="0.07 0.009 0.008" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_door_7" type="box" pos="2.03875 -0.292 0.4875" size="0.28525 0.011 0.3805" quat="1 0 0 0" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_pull_7" type="box" pos="2.03875 -0.312 0.78" size="0.07 0.009 0.008" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_worktop_left" type="box" pos="-1.6775 0 0.8975" size="0.6725 0.325 0.0225" quat="1 0 0 0" rgba="0.84 0.82 0.76 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_worktop_right" type="box" pos="0.9575 0 0.8975" size="1.3925 0.325 0.0225" quat="1 0 0 0" rgba="0.84 0.82 0.76 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_worktop_bridge_-1" type="box" pos="-0.72 -0.2575 0.8975" size="0.285 0.0675 0.0225" quat="1 0 0 0" rgba="0.84 0.82 0.76 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_sink_rim_front_back_-1" type="box" pos="-0.72 -0.19 0.922" size="0.3025 0.009 0.004" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_sink_rim_side_-1" type="box" pos="-1.005 0 0.922" size="0.009 0.19 0.004" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_worktop_bridge_1" type="box" pos="-0.72 0.2575 0.8975" size="0.285 0.0675 0.0225" quat="1 0 0 0" rgba="0.84 0.82 0.76 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_sink_rim_front_back_1" type="box" pos="-0.72 0.19 0.922" size="0.3025 0.009 0.004" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_sink_rim_side_1" type="box" pos="-0.435 0 0.922" size="0.009 0.19 0.004" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_sink_basin" type="box" pos="-0.72 0 0.879" size="0.285 0.19 0.004" quat="1 0 0 0" rgba="0.37 0.42 0.44 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_drain" type="cylinder" pos="-0.59 0.07 0.885" size="0.024 0.003" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_faucet_base" type="cylinder" pos="-0.72 0.249 0.985" size="0.016 0.065" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_faucet_spout" type="box" pos="-0.72 0.178 1.05" size="0.014 0.083 0.0125" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_faucet_nozzle" type="cylinder" pos="-0.72 0.106 1.033" size="0.014 0.02" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="north_counter_cutting_board" type="box" pos="0.32 -0.01 0.932" size="0.195 0.12 0.012" quat="0.9987503 0 0 0.04997917" rgba="0.66 0.47 0.33 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="west_counter" type="box" pos="-3.12 1.01 0.46" size="0.325 1.625 0.46" rgba="0.26 0.43 0.42 1" group="3" />
+    <body name="west_counter_visuals" pos="-3.12 1.01 0">
+      <geom name="west_counter_recessed_toe_kick" type="box" pos="-0.025 1.530808e-18 0.05" size="1.595 0.265 0.05" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_cabinet_cases" type="box" pos="-0.013 7.960204e-19 0.4875" size="1.6075 0.295 0.3875" quat="0.7071068 0 0 0.7071068" rgba="0.1872 0.3096 0.3024 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_door_0" type="box" pos="0.292 -1.284 0.4875" size="0.315 0.011 0.3805" quat="0.7071068 0 0 0.7071068" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_pull_0" type="box" pos="0.312 -1.284 0.78" size="0.07 0.009 0.008" quat="0.7071068 0 0 0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_door_1" type="box" pos="0.292 -0.642 0.4875" size="0.315 0.011 0.3805" quat="0.7071068 0 0 0.7071068" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_pull_1" type="box" pos="0.312 -0.642 0.78" size="0.07 0.009 0.008" quat="0.7071068 0 0 0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_door_2" type="box" pos="0.292 -1.787984e-17 0.4875" size="0.315 0.011 0.3805" quat="0.7071068 0 0 0.7071068" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_pull_2" type="box" pos="0.312 -1.910449e-17 0.78" size="0.07 0.009 0.008" quat="0.7071068 0 0 0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_door_3" type="box" pos="0.292 0.642 0.4875" size="0.315 0.011 0.3805" quat="0.7071068 0 0 0.7071068" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_pull_3" type="box" pos="0.312 0.642 0.78" size="0.07 0.009 0.008" quat="0.7071068 0 0 0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_door_4" type="box" pos="0.292 1.284 0.4875" size="0.315 0.011 0.3805" quat="0.7071068 0 0 0.7071068" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_pull_4" type="box" pos="0.312 1.284 0.78" size="0.07 0.009 0.008" quat="0.7071068 0 0 0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_worktop" type="box" pos="0 0 0.8975" size="1.625 0.325 0.0225" quat="0.7071068 0 0 0.7071068" rgba="0.84 0.82 0.76 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_ceramic_cooktop" type="box" pos="-0.02 1.224647e-18 0.929" size="0.31 0.245 0.009" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_burner_ring_0" type="cylinder" pos="0.09 -0.15 0.939" size="0.086 0.002" quat="0.7071068 0 0 0.7071068" rgba="0.32 0.34 0.35 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_burner_glass_0" type="cylinder" pos="0.09 -0.15 0.942" size="0.08 0.002" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_burner_ring_1" type="cylinder" pos="0.09 0.15 0.939" size="0.086 0.002" quat="0.7071068 0 0 0.7071068" rgba="0.32 0.34 0.35 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_burner_glass_1" type="cylinder" pos="0.09 0.15 0.942" size="0.08 0.002" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_burner_ring_2" type="cylinder" pos="-0.14 -0.15 0.939" size="0.086 0.002" quat="0.7071068 0 0 0.7071068" rgba="0.32 0.34 0.35 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_burner_glass_2" type="cylinder" pos="-0.14 -0.15 0.942" size="0.08 0.002" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_burner_ring_3" type="cylinder" pos="-0.14 0.15 0.939" size="0.086 0.002" quat="0.7071068 0 0 0.7071068" rgba="0.32 0.34 0.35 1" group="2" contype="0" conaffinity="0" />
+      <geom name="west_counter_burner_glass_3" type="cylinder" pos="-0.14 0.15 0.942" size="0.08 0.002" quat="0.7071068 0 0 0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="refrigerator" type="box" pos="2.78 2.23 0.925" size="0.43 0.41 0.925" rgba="0.48 0.52 0.55 1" group="3" />
+    <body name="refrigerator_visuals" pos="2.78 2.23 0">
+      <geom name="refrigerator_case" type="box" pos="0 0.038 0.925" size="0.43 0.372 0.925" quat="1 0 0 0" rgba="0.39 0.43 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="refrigerator_plinth" type="box" pos="0 -0.37 0.035" size="0.405 0.04 0.035" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="refrigerator_freezer_drawer" type="box" pos="0 -0.369 0.338" size="0.422 0.034 0.26" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="refrigerator_freezer_pull" type="box" pos="0 -0.404 0.53" size="0.2795 0.009 0.0115" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="refrigerator_upper_door_-1" type="box" pos="-0.215 -0.369 1.225" size="0.209 0.034 0.615" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="refrigerator_upper_pull_-1" type="box" pos="-0.072 -0.406 1.11" size="0.011 0.012 0.175" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="refrigerator_upper_door_1" type="box" pos="0.215 -0.369 1.225" size="0.209 0.034 0.615" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="refrigerator_upper_pull_1" type="box" pos="0.072 -0.406 1.11" size="0.011 0.012 0.175" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="refrigerator_control_panel" type="box" pos="0.215 -0.404 1.46" size="0.045 0.003 0.0335" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="island" type="box" pos="0.48 0.27 0.45" size="0.95 0.475 0.45" rgba="0.76 0.73 0.64 1" group="3" />
+    <body name="island_visuals" pos="0.48 0.27 0">
+      <geom name="island_recessed_toe_kick" type="box" pos="0 0.025 0.05" size="0.92 0.415 0.05" quat="1 0 0 0" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="island_cabinet_cases" type="box" pos="0 0.013 0.4775" size="0.9325 0.445 0.3775" quat="1 0 0 0" rgba="0.216 0.3096 0.2736 1" group="2" contype="0" conaffinity="0" />
+      <geom name="island_door_0" type="box" pos="-0.62 -0.442 0.4775" size="0.304 0.011 0.3705" quat="1 0 0 0" rgba="0.3 0.43 0.38 1" group="2" contype="0" conaffinity="0" />
+      <geom name="island_pull_0" type="box" pos="-0.62 -0.462 0.76" size="0.07 0.009 0.008" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="island_door_1" type="box" pos="0 -0.442 0.4775" size="0.304 0.011 0.3705" quat="1 0 0 0" rgba="0.3 0.43 0.38 1" group="2" contype="0" conaffinity="0" />
+      <geom name="island_pull_1" type="box" pos="0 -0.462 0.76" size="0.07 0.009 0.008" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="island_door_2" type="box" pos="0.62 -0.442 0.4775" size="0.304 0.011 0.3705" quat="1 0 0 0" rgba="0.3 0.43 0.38 1" group="2" contype="0" conaffinity="0" />
+      <geom name="island_pull_2" type="box" pos="0.62 -0.462 0.76" size="0.07 0.009 0.008" quat="1 0 0 0" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="island_worktop" type="box" pos="0 0 0.8775" size="0.95 0.475 0.0225" quat="1 0 0 0" rgba="0.84 0.82 0.76 1" group="2" contype="0" conaffinity="0" />
+      <geom name="island_bowl_base" type="cylinder" pos="0.51 0.08 0.919" size="0.095 0.019" quat="1 0 0 0" rgba="0.35 0.41 0.45 1" group="2" contype="0" conaffinity="0" />
+      <geom name="island_bowl_rim" type="cylinder" pos="0.51 0.08 0.949" size="0.143 0.012" quat="1 0 0 0" rgba="0.52 0.57 0.59 1" group="2" contype="0" conaffinity="0" />
+      <geom name="island_bowl_interior" type="cylinder" pos="0.51 0.08 0.961" size="0.128 0.003" quat="1 0 0 0" rgba="0.26 0.31 0.34 1" group="2" contype="0" conaffinity="0" />
+    </body>
+    <geom name="pantry" type="box" pos="2.98 -1.82 0.95" size="0.425 0.56 0.95" rgba="0.26 0.43 0.42 1" group="3" />
+    <body name="pantry_visuals" pos="2.98 -1.82 0">
+      <geom name="pantry_recessed_toe_kick" type="box" pos="0.025 1.530808e-18 0.05" size="0.53 0.365 0.05" quat="0.7071068 0 0 -0.7071068" rgba="0.15 0.18 0.19 1" group="2" contype="0" conaffinity="0" />
+      <geom name="pantry_cabinet_cases" type="box" pos="0.013 7.960204e-19 0.9775" size="0.5425 0.395 0.8775" quat="0.7071068 0 0 -0.7071068" rgba="0.1872 0.3096 0.3024 1" group="2" contype="0" conaffinity="0" />
+      <geom name="pantry_door_0" type="box" pos="-0.392 0.27 0.9775" size="0.264 0.011 0.8705" quat="0.7071068 0 0 -0.7071068" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="pantry_pull_0" type="box" pos="-0.412 0.15 1.12" size="0.009 0.009 0.11" quat="0.7071068 0 0 -0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="pantry_door_1" type="box" pos="-0.392 -0.27 0.9775" size="0.264 0.011 0.8705" quat="0.7071068 0 0 -0.7071068" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+      <geom name="pantry_pull_1" type="box" pos="-0.412 -0.39 1.12" size="0.009 0.009 0.11" quat="0.7071068 0 0 -0.7071068" rgba="0.59 0.62 0.63 1" group="2" contype="0" conaffinity="0" />
+      <geom name="pantry_top_trim" type="box" pos="0 0 1.8775" size="0.56 0.425 0.0225" quat="0.7071068 0 0 -0.7071068" rgba="0.26 0.43 0.42 1" group="2" contype="0" conaffinity="0" />
+    </body>
   </worldbody>
 </mujoco>

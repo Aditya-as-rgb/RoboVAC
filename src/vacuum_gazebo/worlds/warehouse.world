@@ -38,6 +38,7 @@
           </geometry>
         </collision>
         <visual name="visual">
+          <pose>0 0 0 0 0 0</pose>
           <geometry>
             <box>
               <size>14 11 0.1</size>
@@ -46,6 +47,241 @@
           <material>
             <ambient>0.56 0.54 0.51 1</ambient>
             <diffuse>0.56 0.54 0.51 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_0_-1">
+          <pose>-5.04 -2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_0_1">
+          <pose>-5.04 2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_1_-1">
+          <pose>-3.87 -2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_1_1">
+          <pose>-3.87 2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_2_-1">
+          <pose>-1.63 -2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_2_1">
+          <pose>-1.63 2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_3_-1">
+          <pose>-0.47 -2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_3_1">
+          <pose>-0.47 2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_4_-1">
+          <pose>1.52 -2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_4_1">
+          <pose>1.52 2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_5_-1">
+          <pose>2.68 -2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_5_1">
+          <pose>2.68 2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_6_-1">
+          <pose>4.07 -2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_6_1">
+          <pose>4.07 2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_7_-1">
+          <pose>5.23 -2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="aisle_stripe_7_1">
+          <pose>5.23 2.68 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.038 2.72 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="cross_aisle_stripe_-1">
+          <pose>0 -1.03 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>12.4 0.048 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="cross_aisle_stripe_1">
+          <pose>0 1.03 0.052 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>12.4 0.048 0.001</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.69 0.61 0.4 1</ambient>
+            <diffuse>0.69 0.61 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -62,6 +298,7 @@
           </geometry>
         </collision>
         <visual name="visual">
+          <pose>0 0 0 0 0 0</pose>
           <geometry>
             <box>
               <size>0.12 10.12 2</size>
@@ -70,6 +307,7 @@
           <material>
             <ambient>0.72 0.74 0.73 1</ambient>
             <diffuse>0.72 0.74 0.73 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -86,6 +324,7 @@
           </geometry>
         </collision>
         <visual name="visual">
+          <pose>0 0 0 0 0 0</pose>
           <geometry>
             <box>
               <size>0.12 10.12 2</size>
@@ -94,6 +333,7 @@
           <material>
             <ambient>0.72 0.74 0.73 1</ambient>
             <diffuse>0.72 0.74 0.73 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -110,6 +350,7 @@
           </geometry>
         </collision>
         <visual name="visual">
+          <pose>0 0 0 0 0 0</pose>
           <geometry>
             <box>
               <size>13 0.12 2</size>
@@ -118,6 +359,7 @@
           <material>
             <ambient>0.72 0.74 0.73 1</ambient>
             <diffuse>0.72 0.74 0.73 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -134,6 +376,7 @@
           </geometry>
         </collision>
         <visual name="visual">
+          <pose>0 0 0 0 0 0</pose>
           <geometry>
             <box>
               <size>13 0.12 2</size>
@@ -142,6 +385,7 @@
           <material>
             <ambient>0.72 0.74 0.73 1</ambient>
             <diffuse>0.72 0.74 0.73 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -157,15 +401,589 @@
             </box>
           </geometry>
         </collision>
-        <visual name="visual">
+        <visual name="left_upright_-1">
+          <pose>0.327 -1.441 0 0 0 1.570796</pose>
           <geometry>
             <box>
-              <size>0.72 2.95 1.65</size>
+              <size>0.068 0.066 1.65</size>
             </box>
           </geometry>
           <material>
             <ambient>0.29 0.36 0.42 1</ambient>
             <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="left_upright_1">
+          <pose>-0.327 -1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_-1">
+          <pose>0.327 -2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_1">
+          <pose>-0.327 2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_-1">
+          <pose>0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_1">
+          <pose>-0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_-1">
+          <pose>0.321 -1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_1">
+          <pose>-0.321 1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_0">
+          <pose>0 0 -0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_-1">
+          <pose>0.321 -1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_1">
+          <pose>-0.321 1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_1">
+          <pose>0 0 -0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_-1">
+          <pose>0.321 -1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_1">
+          <pose>-0.321 1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_2">
+          <pose>0 0 0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0">
+          <pose>-0.079 -0.95 -0.421 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_tape">
+          <pose>-0.079 -0.95 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_label">
+          <pose>0.005 -0.862 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1">
+          <pose>0.079 -0.39 -0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1_tape">
+          <pose>0.079 -0.39 -0.3145 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1_label">
+          <pose>0.163 -0.3152 -0.3145 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2">
+          <pose>-0.079 0.43 -0.396 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2_tape">
+          <pose>-0.079 0.43 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2_label">
+          <pose>0.005 0.529 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3">
+          <pose>0.079 0.98 -0.421 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3_tape">
+          <pose>0.079 0.98 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3_label">
+          <pose>0.163 1.068 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0">
+          <pose>-0.079 -0.95 0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0_tape">
+          <pose>-0.079 -0.95 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0_label">
+          <pose>0.005 -0.8752 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3">
+          <pose>0.079 0.98 0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_tape">
+          <pose>0.079 0.98 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_label">
+          <pose>0.163 1.0548 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0">
+          <pose>-0.079 -0.95 0.624 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_tape">
+          <pose>-0.079 -0.95 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_label">
+          <pose>0.005 -0.851 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1">
+          <pose>0.079 -0.39 0.599 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_tape">
+          <pose>0.079 -0.39 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_label">
+          <pose>0.163 -0.302 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2">
+          <pose>-0.079 0.43 0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2_tape">
+          <pose>-0.079 0.43 0.7055 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2_label">
+          <pose>0.005 0.5048 0.7055 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3">
+          <pose>0.079 0.98 0.624 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3_tape">
+          <pose>0.079 0.98 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3_label">
+          <pose>0.163 1.079 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -181,15 +999,511 @@
             </box>
           </geometry>
         </collision>
-        <visual name="visual">
+        <visual name="left_upright_-1">
+          <pose>0.327 -1.441 0 0 0 1.570796</pose>
           <geometry>
             <box>
-              <size>0.72 2.95 1.65</size>
+              <size>0.068 0.066 1.65</size>
             </box>
           </geometry>
           <material>
             <ambient>0.29 0.36 0.42 1</ambient>
             <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="left_upright_1">
+          <pose>-0.327 -1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_-1">
+          <pose>0.327 -2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_1">
+          <pose>-0.327 2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_-1">
+          <pose>0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_1">
+          <pose>-0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_-1">
+          <pose>0.321 -1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_1">
+          <pose>-0.321 1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_0">
+          <pose>0 0 -0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_-1">
+          <pose>0.321 -1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_1">
+          <pose>-0.321 1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_1">
+          <pose>0 0 -0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_-1">
+          <pose>0.321 -1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_1">
+          <pose>-0.321 1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_2">
+          <pose>0 0 0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0">
+          <pose>-0.079 -0.95 -0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_tape">
+          <pose>-0.079 -0.95 -0.3145 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_label">
+          <pose>0.005 -0.8752 -0.3145 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1">
+          <pose>0.079 -0.39 -0.396 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1_tape">
+          <pose>0.079 -0.39 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1_label">
+          <pose>0.163 -0.291 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1">
+          <pose>0.079 -0.39 0.089 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_tape">
+          <pose>0.079 -0.39 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_label">
+          <pose>0.163 -0.302 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2">
+          <pose>-0.079 0.43 0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_tape">
+          <pose>-0.079 0.43 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_label">
+          <pose>0.005 0.5048 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3">
+          <pose>0.079 0.98 0.114 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_tape">
+          <pose>0.079 0.98 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_label">
+          <pose>0.163 1.079 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0">
+          <pose>-0.079 -0.95 0.599 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_tape">
+          <pose>-0.079 -0.95 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_label">
+          <pose>0.005 -0.862 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1">
+          <pose>0.079 -0.39 0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_tape">
+          <pose>0.079 -0.39 0.7055 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_label">
+          <pose>0.163 -0.3152 0.7055 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2">
+          <pose>-0.079 0.43 0.624 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2_tape">
+          <pose>-0.079 0.43 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2_label">
+          <pose>0.005 0.529 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -205,15 +1519,550 @@
             </box>
           </geometry>
         </collision>
-        <visual name="visual">
+        <visual name="left_upright_-1">
+          <pose>0.327 -1.441 0 0 0 1.570796</pose>
           <geometry>
             <box>
-              <size>0.72 2.95 1.65</size>
+              <size>0.068 0.066 1.65</size>
             </box>
           </geometry>
           <material>
             <ambient>0.29 0.36 0.42 1</ambient>
             <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="left_upright_1">
+          <pose>-0.327 -1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_-1">
+          <pose>0.327 -2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_1">
+          <pose>-0.327 2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_-1">
+          <pose>0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_1">
+          <pose>-0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_-1">
+          <pose>0.321 -1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_1">
+          <pose>-0.321 1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_0">
+          <pose>0 0 -0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_-1">
+          <pose>0.321 -1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_1">
+          <pose>-0.321 1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_1">
+          <pose>0 0 -0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_-1">
+          <pose>0.321 -1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_1">
+          <pose>-0.321 1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_2">
+          <pose>0 0 0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0">
+          <pose>-0.079 -0.95 -0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_tape">
+          <pose>-0.079 -0.95 -0.3145 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_label">
+          <pose>0.005 -0.8752 -0.3145 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1">
+          <pose>0.079 -0.39 -0.396 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1_tape">
+          <pose>0.079 -0.39 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1_label">
+          <pose>0.163 -0.291 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2">
+          <pose>-0.079 0.43 -0.421 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2_tape">
+          <pose>-0.079 0.43 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2_label">
+          <pose>0.005 0.518 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2">
+          <pose>-0.079 0.43 0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_tape">
+          <pose>-0.079 0.43 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_label">
+          <pose>0.005 0.5048 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3">
+          <pose>0.079 0.98 0.114 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_tape">
+          <pose>0.079 0.98 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_label">
+          <pose>0.163 1.079 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0">
+          <pose>-0.079 -0.95 0.599 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_tape">
+          <pose>-0.079 -0.95 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_label">
+          <pose>0.005 -0.862 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1">
+          <pose>0.079 -0.39 0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_tape">
+          <pose>0.079 -0.39 0.7055 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_label">
+          <pose>0.163 -0.3152 0.7055 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2">
+          <pose>-0.079 0.43 0.624 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2_tape">
+          <pose>-0.079 0.43 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2_label">
+          <pose>0.005 0.529 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3">
+          <pose>0.079 0.98 0.599 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3_tape">
+          <pose>0.079 0.98 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3_label">
+          <pose>0.163 1.068 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -229,15 +2078,511 @@
             </box>
           </geometry>
         </collision>
-        <visual name="visual">
+        <visual name="left_upright_-1">
+          <pose>0.327 -1.441 0 0 0 1.570796</pose>
           <geometry>
             <box>
-              <size>0.72 2.95 1.65</size>
+              <size>0.068 0.066 1.65</size>
             </box>
           </geometry>
           <material>
             <ambient>0.29 0.36 0.42 1</ambient>
             <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="left_upright_1">
+          <pose>-0.327 -1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_-1">
+          <pose>0.327 -2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_1">
+          <pose>-0.327 2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_-1">
+          <pose>0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_1">
+          <pose>-0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_-1">
+          <pose>0.321 -1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_1">
+          <pose>-0.321 1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_0">
+          <pose>0 0 -0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_-1">
+          <pose>0.321 -1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_1">
+          <pose>-0.321 1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_1">
+          <pose>0 0 -0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_-1">
+          <pose>0.321 -1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_1">
+          <pose>-0.321 1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_2">
+          <pose>0 0 0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0">
+          <pose>-0.079 -0.95 -0.396 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_tape">
+          <pose>-0.079 -0.95 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_label">
+          <pose>0.005 -0.851 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3">
+          <pose>0.079 0.98 -0.396 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3_tape">
+          <pose>0.079 0.98 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3_label">
+          <pose>0.163 1.079 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0">
+          <pose>-0.079 -0.95 0.089 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0_tape">
+          <pose>-0.079 -0.95 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0_label">
+          <pose>0.005 -0.862 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1">
+          <pose>0.079 -0.39 0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_tape">
+          <pose>0.079 -0.39 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_label">
+          <pose>0.163 -0.3152 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2">
+          <pose>-0.079 0.43 0.114 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_tape">
+          <pose>-0.079 0.43 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_label">
+          <pose>0.005 0.529 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3">
+          <pose>0.079 0.98 0.089 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_tape">
+          <pose>0.079 0.98 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_label">
+          <pose>0.163 1.068 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0">
+          <pose>-0.079 -0.95 0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_tape">
+          <pose>-0.079 -0.95 0.7055 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_label">
+          <pose>0.005 -0.8752 0.7055 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1">
+          <pose>0.079 -0.39 0.624 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_tape">
+          <pose>0.079 -0.39 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_label">
+          <pose>0.163 -0.291 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -253,15 +2598,511 @@
             </box>
           </geometry>
         </collision>
-        <visual name="visual">
+        <visual name="left_upright_-1">
+          <pose>0.327 -1.441 0 0 0 1.570796</pose>
           <geometry>
             <box>
-              <size>0.72 2.95 1.65</size>
+              <size>0.068 0.066 1.65</size>
             </box>
           </geometry>
           <material>
             <ambient>0.29 0.36 0.42 1</ambient>
             <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="left_upright_1">
+          <pose>-0.327 -1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_-1">
+          <pose>0.327 -2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_1">
+          <pose>-0.327 2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_-1">
+          <pose>0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_1">
+          <pose>-0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_-1">
+          <pose>0.321 -1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_1">
+          <pose>-0.321 1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_0">
+          <pose>0 0 -0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_-1">
+          <pose>0.321 -1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_1">
+          <pose>-0.321 1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_1">
+          <pose>0 0 -0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_-1">
+          <pose>0.321 -1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_1">
+          <pose>-0.321 1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_2">
+          <pose>0 0 0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0">
+          <pose>-0.079 -0.95 -0.396 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_tape">
+          <pose>-0.079 -0.95 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_label">
+          <pose>0.005 -0.851 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1">
+          <pose>0.079 -0.39 -0.421 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1_tape">
+          <pose>0.079 -0.39 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1_label">
+          <pose>0.163 -0.302 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1">
+          <pose>0.079 -0.39 0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_tape">
+          <pose>0.079 -0.39 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_label">
+          <pose>0.163 -0.3152 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2">
+          <pose>-0.079 0.43 0.114 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_tape">
+          <pose>-0.079 0.43 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_label">
+          <pose>0.005 0.529 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3">
+          <pose>0.079 0.98 0.089 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_tape">
+          <pose>0.079 0.98 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_label">
+          <pose>0.163 1.068 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0">
+          <pose>-0.079 -0.95 0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_tape">
+          <pose>-0.079 -0.95 0.7055 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_label">
+          <pose>0.005 -0.8752 0.7055 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1">
+          <pose>0.079 -0.39 0.624 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_tape">
+          <pose>0.079 -0.39 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_label">
+          <pose>0.163 -0.291 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2">
+          <pose>-0.079 0.43 0.599 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2_tape">
+          <pose>-0.079 0.43 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2_label">
+          <pose>0.005 0.518 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -277,15 +3118,511 @@
             </box>
           </geometry>
         </collision>
-        <visual name="visual">
+        <visual name="left_upright_-1">
+          <pose>0.327 -1.441 0 0 0 1.570796</pose>
           <geometry>
             <box>
-              <size>0.72 2.95 1.65</size>
+              <size>0.068 0.066 1.65</size>
             </box>
           </geometry>
           <material>
             <ambient>0.29 0.36 0.42 1</ambient>
             <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="left_upright_1">
+          <pose>-0.327 -1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_-1">
+          <pose>0.327 -2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_1">
+          <pose>-0.327 2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_-1">
+          <pose>0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_1">
+          <pose>-0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_-1">
+          <pose>0.321 -1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_1">
+          <pose>-0.321 1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_0">
+          <pose>0 0 -0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_-1">
+          <pose>0.321 -1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_1">
+          <pose>-0.321 1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_1">
+          <pose>0 0 -0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_-1">
+          <pose>0.321 -1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_1">
+          <pose>-0.321 1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_2">
+          <pose>0 0 0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2">
+          <pose>-0.079 0.43 -0.396 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2_tape">
+          <pose>-0.079 0.43 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2_label">
+          <pose>0.005 0.529 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3">
+          <pose>0.079 0.98 -0.421 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3_tape">
+          <pose>0.079 0.98 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3_label">
+          <pose>0.163 1.068 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0">
+          <pose>-0.079 -0.95 0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0_tape">
+          <pose>-0.079 -0.95 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0_label">
+          <pose>0.005 -0.8752 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1">
+          <pose>0.079 -0.39 0.114 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_tape">
+          <pose>0.079 -0.39 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_label">
+          <pose>0.163 -0.291 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2">
+          <pose>-0.079 0.43 0.089 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_tape">
+          <pose>-0.079 0.43 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_label">
+          <pose>0.005 0.518 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3">
+          <pose>0.079 0.98 0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_tape">
+          <pose>0.079 0.98 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_label">
+          <pose>0.163 1.0548 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0">
+          <pose>-0.079 -0.95 0.624 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_tape">
+          <pose>-0.079 -0.95 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_label">
+          <pose>0.005 -0.851 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3">
+          <pose>0.079 0.98 0.624 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3_tape">
+          <pose>0.079 0.98 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3_label">
+          <pose>0.163 1.079 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -301,15 +3638,511 @@
             </box>
           </geometry>
         </collision>
-        <visual name="visual">
+        <visual name="left_upright_-1">
+          <pose>0.327 -1.441 0 0 0 1.570796</pose>
           <geometry>
             <box>
-              <size>0.72 2.95 1.65</size>
+              <size>0.068 0.066 1.65</size>
             </box>
           </geometry>
           <material>
             <ambient>0.29 0.36 0.42 1</ambient>
             <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="left_upright_1">
+          <pose>-0.327 -1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_-1">
+          <pose>0.327 -2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_1">
+          <pose>-0.327 2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_-1">
+          <pose>0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_1">
+          <pose>-0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_-1">
+          <pose>0.321 -1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_1">
+          <pose>-0.321 1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_0">
+          <pose>0 0 -0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_-1">
+          <pose>0.321 -1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_1">
+          <pose>-0.321 1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_1">
+          <pose>0 0 -0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_-1">
+          <pose>0.321 -1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_1">
+          <pose>-0.321 1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_2">
+          <pose>0 0 0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0">
+          <pose>-0.079 -0.95 -0.421 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_tape">
+          <pose>-0.079 -0.95 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_0_label">
+          <pose>0.005 -0.862 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3">
+          <pose>0.079 0.98 -0.421 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3_tape">
+          <pose>0.079 0.98 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3_label">
+          <pose>0.163 1.068 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0">
+          <pose>-0.079 -0.95 0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0_tape">
+          <pose>-0.079 -0.95 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0_label">
+          <pose>0.005 -0.8752 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1">
+          <pose>0.079 -0.39 0.114 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_tape">
+          <pose>0.079 -0.39 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_label">
+          <pose>0.163 -0.291 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2">
+          <pose>-0.079 0.43 0.089 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_tape">
+          <pose>-0.079 0.43 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_label">
+          <pose>0.005 0.518 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3">
+          <pose>0.079 0.98 0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_tape">
+          <pose>0.079 0.98 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_3_label">
+          <pose>0.163 1.0548 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0">
+          <pose>-0.079 -0.95 0.624 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_tape">
+          <pose>-0.079 -0.95 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_0_label">
+          <pose>0.005 -0.851 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1">
+          <pose>0.079 -0.39 0.599 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_tape">
+          <pose>0.079 -0.39 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_1_label">
+          <pose>0.163 -0.302 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -325,15 +4158,511 @@
             </box>
           </geometry>
         </collision>
-        <visual name="visual">
+        <visual name="left_upright_-1">
+          <pose>0.327 -1.441 0 0 0 1.570796</pose>
           <geometry>
             <box>
-              <size>0.72 2.95 1.65</size>
+              <size>0.068 0.066 1.65</size>
             </box>
           </geometry>
           <material>
             <ambient>0.29 0.36 0.42 1</ambient>
             <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="left_upright_1">
+          <pose>-0.327 -1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_-1">
+          <pose>0.327 -2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="middle_upright_1">
+          <pose>-0.327 2.002298e-17 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_-1">
+          <pose>0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="right_upright_1">
+          <pose>-0.327 1.441 0 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.068 0.066 1.65</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.29 0.36 0.42 1</ambient>
+            <diffuse>0.29 0.36 0.42 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_-1">
+          <pose>0.321 -1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_0_1">
+          <pose>-0.321 1.965558e-17 -0.625 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_0">
+          <pose>0 0 -0.579 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_-1">
+          <pose>0.321 -1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_1_1">
+          <pose>-0.321 1.965558e-17 -0.115 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_1">
+          <pose>0 0 -0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_-1">
+          <pose>0.321 -1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="beam_2_1">
+          <pose>-0.321 1.965558e-17 0.395 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.95 0.076 0.075</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.66 0.35 0.16 1</ambient>
+            <diffuse>0.66 0.35 0.16 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="shelf_2">
+          <pose>0 0 0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>2.87 0.59 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.45 0.4 1</ambient>
+            <diffuse>0.48 0.45 0.4 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1">
+          <pose>0.079 -0.39 -0.396 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1_tape">
+          <pose>0.079 -0.39 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_1_label">
+          <pose>0.163 -0.291 -0.2245 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2">
+          <pose>-0.079 0.43 -0.421 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2_tape">
+          <pose>-0.079 0.43 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_2_label">
+          <pose>0.005 0.518 -0.2745 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3">
+          <pose>0.079 0.98 -0.441 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3_tape">
+          <pose>0.079 0.98 -0.3145 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_0_3_label">
+          <pose>0.163 1.0548 -0.3145 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0">
+          <pose>-0.079 -0.95 0.114 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0_tape">
+          <pose>-0.079 -0.95 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_0_label">
+          <pose>0.005 -0.851 0.2855 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1">
+          <pose>0.079 -0.39 0.089 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_tape">
+          <pose>0.079 -0.39 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_1_label">
+          <pose>0.163 -0.302 0.2355 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2">
+          <pose>-0.079 0.43 0.069 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.34 0.4 0.25</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.61 0.48 0.33 1</ambient>
+            <diffuse>0.61 0.48 0.33 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_tape">
+          <pose>-0.079 0.43 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_1_2_label">
+          <pose>0.005 0.5048 0.1955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2">
+          <pose>-0.079 0.43 0.624 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.45 0.4 0.34</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.57 0.41 1</ambient>
+            <diffuse>0.7 0.57 0.41 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2_tape">
+          <pose>-0.079 0.43 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_2_label">
+          <pose>0.005 0.529 0.7955 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3">
+          <pose>0.079 0.98 0.599 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.4 0.4 0.29</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.43 0.31 1</ambient>
+            <diffuse>0.53 0.43 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3_tape">
+          <pose>0.079 0.98 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.4 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="carton_2_3_label">
+          <pose>0.163 1.068 0.7455 0 0 1.570796</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -349,15 +4678,186 @@
             </box>
           </geometry>
         </collision>
-        <visual name="visual">
+        <visual name="stringer_0">
+          <pose>-0.3528 0 -0.209 0 0 0</pose>
           <geometry>
             <box>
-              <size>0.84 0.95 0.52</size>
+              <size>0.11 0.95 0.102</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.46 0.33 0.22 1</ambient>
+            <diffuse>0.46 0.33 0.22 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="stringer_1">
+          <pose>0 0 -0.209 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.11 0.95 0.102</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.46 0.33 0.22 1</ambient>
+            <diffuse>0.46 0.33 0.22 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="stringer_2">
+          <pose>0.3528 0 -0.209 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.11 0.95 0.102</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.46 0.33 0.22 1</ambient>
+            <diffuse>0.46 0.33 0.22 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_0">
+          <pose>0 -0.38 -0.139 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.84 0.152 0.038</size>
             </box>
           </geometry>
           <material>
             <ambient>0.64 0.45 0.31 1</ambient>
             <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_1">
+          <pose>0 -0.19 -0.139 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.84 0.152 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_2">
+          <pose>0 0 -0.139 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.84 0.152 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_3">
+          <pose>0 0.19 -0.139 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.84 0.152 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_4">
+          <pose>0 0.38 -0.139 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.84 0.152 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_0">
+          <pose>-0.2016 -0.03 0.07 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.3738 0.779 0.38</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.56 0.43 0.29 1</ambient>
+            <diffuse>0.56 0.43 0.29 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_0_tape">
+          <pose>-0.2016 -0.03 0.2615 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.779 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_0_label">
+          <pose>-0.119364 -0.19359 0.2615 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_1">
+          <pose>0.2016 -0.03 0.04 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.3738 0.779 0.32</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.51 0.36 1</ambient>
+            <diffuse>0.64 0.51 0.36 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_1_tape">
+          <pose>0.2016 -0.03 0.2015 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.779 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_1_label">
+          <pose>0.283836 -0.19359 0.2015 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -373,15 +4873,186 @@
             </box>
           </geometry>
         </collision>
-        <visual name="visual">
+        <visual name="stringer_0">
+          <pose>-0.336 0 -0.289 0 0 0</pose>
           <geometry>
             <box>
-              <size>0.8 1.1 0.68</size>
+              <size>0.11 1.1 0.102</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.46 0.33 0.22 1</ambient>
+            <diffuse>0.46 0.33 0.22 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="stringer_1">
+          <pose>0 0 -0.289 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.11 1.1 0.102</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.46 0.33 0.22 1</ambient>
+            <diffuse>0.46 0.33 0.22 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="stringer_2">
+          <pose>0.336 0 -0.289 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.11 1.1 0.102</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.46 0.33 0.22 1</ambient>
+            <diffuse>0.46 0.33 0.22 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_0">
+          <pose>0 -0.44 -0.219 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.8 0.176 0.038</size>
             </box>
           </geometry>
           <material>
             <ambient>0.64 0.45 0.31 1</ambient>
             <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_1">
+          <pose>0 -0.22 -0.219 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.8 0.176 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_2">
+          <pose>0 0 -0.219 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.8 0.176 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_3">
+          <pose>0 0.22 -0.219 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.8 0.176 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_4">
+          <pose>0 0.44 -0.219 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.8 0.176 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_0">
+          <pose>-0.192 -0.03 0.07 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.356 0.902 0.54</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.56 0.43 0.29 1</ambient>
+            <diffuse>0.56 0.43 0.29 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_0_tape">
+          <pose>-0.192 -0.03 0.3415 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.902 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_0_label">
+          <pose>-0.11368 -0.21942 0.3415 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_1">
+          <pose>0.192 -0.03 0.04 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.356 0.902 0.48</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.51 0.36 1</ambient>
+            <diffuse>0.64 0.51 0.36 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_1_tape">
+          <pose>0.192 -0.03 0.2815 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.902 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_1_label">
+          <pose>0.27032 -0.21942 0.2815 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
@@ -397,15 +5068,186 @@
             </box>
           </geometry>
         </collision>
-        <visual name="visual">
+        <visual name="stringer_0">
+          <pose>-0.4536 0 -0.339 0 0 0</pose>
           <geometry>
             <box>
-              <size>1.08 0.88 0.78</size>
+              <size>0.11 0.88 0.102</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.46 0.33 0.22 1</ambient>
+            <diffuse>0.46 0.33 0.22 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="stringer_1">
+          <pose>0 0 -0.339 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.11 0.88 0.102</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.46 0.33 0.22 1</ambient>
+            <diffuse>0.46 0.33 0.22 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="stringer_2">
+          <pose>0.4536 0 -0.339 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.11 0.88 0.102</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.46 0.33 0.22 1</ambient>
+            <diffuse>0.46 0.33 0.22 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_0">
+          <pose>0 -0.352 -0.269 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.08 0.1408 0.038</size>
             </box>
           </geometry>
           <material>
             <ambient>0.64 0.45 0.31 1</ambient>
             <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_1">
+          <pose>0 -0.176 -0.269 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.08 0.1408 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_2">
+          <pose>0 0 -0.269 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.08 0.1408 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_3">
+          <pose>0 0.176 -0.269 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.08 0.1408 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="deck_board_4">
+          <pose>0 0.352 -0.269 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.08 0.1408 0.038</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.45 0.31 1</ambient>
+            <diffuse>0.64 0.45 0.31 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_0">
+          <pose>-0.2592 -0.03 0.07 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.4806 0.7216 0.64</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.56 0.43 0.29 1</ambient>
+            <diffuse>0.56 0.43 0.29 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_0_tape">
+          <pose>-0.2592 -0.03 0.3915 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.7216 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_0_label">
+          <pose>-0.153468 -0.181536 0.3915 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_1">
+          <pose>0.2592 -0.03 0.04 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.4806 0.7216 0.58</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.64 0.51 0.36 1</ambient>
+            <diffuse>0.64 0.51 0.36 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_1_tape">
+          <pose>0.2592 -0.03 0.3315 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.043 0.7216 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.62 0.45 1</ambient>
+            <diffuse>0.72 0.62 0.45 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
+          </material>
+        </visual>
+        <visual name="load_1_label">
+          <pose>0.364932 -0.181536 0.3315 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.095 0.072 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.78 0.71 1</ambient>
+            <diffuse>0.78 0.78 0.71 1</diffuse>
+            <specular>0.12 0.12 0.12 1</specular>
           </material>
         </visual>
       </link>
