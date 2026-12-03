@@ -15,6 +15,7 @@ from dataclasses import dataclass
 import math
 
 import numpy as np
+from scipy.spatial import cKDTree
 
 
 @dataclass
@@ -112,14 +113,9 @@ def min_clearance(points, grid, blocked):
     """Smallest distance (m) from any point to an occupied/unknown cell edge (conservative)."""
     res = grid.resolution
     rows, cols = np.nonzero(blocked)
-    if len(rows) == 0:
+    if len(rows) == 0 or len(points) == 0:
         return float('inf')
     ox = grid.origin_x + (cols + 0.5) * res
     oy = grid.origin_y + (rows + 0.5) * res
-    pts = np.asarray(points, dtype=float)
-    best = float('inf')
-    for i in range(0, len(pts), 400):
-        chunk = pts[i:i + 400]
-        d = np.hypot(chunk[:, None, 0] - ox[None, :], chunk[:, None, 1] - oy[None, :])
-        best = min(best, float(d.min()))
-    return best - 0.7071 * res
+    distances, _ = cKDTree(np.column_stack((ox, oy))).query(points)
+    return float(distances.min()) - 0.7071 * res

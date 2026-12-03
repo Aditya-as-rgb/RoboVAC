@@ -283,23 +283,19 @@ def furniture_parts(label, width, depth, height, colour):
     return f.parts
 
 
-def floor_details(name, width, depth):
-    if name == 'warehouse':
-        paint = (.69, .61, .40)
-        for i, x in enumerate((-5.04, -3.87, -1.63, -.47, 1.52, 2.68, 4.07, 5.23)):
-            for side in (-1, 1):
-                yield Visual(f'aisle_stripe_{i}_{side}', (x, side * 2.68, .002),
-                             (.038, 2.72, .001), paint)
-        for side in (-1, 1):
-            yield Visual(f'cross_aisle_stripe_{side}', (0, side * 1.03, .002),
-                         (12.4, .048, .001), paint)
+def floor_details(name):
+    # Thin grout-line geometry produced broken edges in the floor camera that
+    # the detector repeatedly classified as hair and crumbs.
+    if name != 'warehouse':
         return
-    spacing = .60 if name == 'kitchen' else .50
-    seam = (.64, .58, .50) if name == 'kitchen' else (.396, .445, .429)
-    for i in range(-int(width / (2 * spacing)), int(width / (2 * spacing)) + 1):
-        yield Visual(f'floor_seam_x_{i}', (i * spacing, 0, .002), (.009, depth, .001), seam)
-    for i in range(-int(depth / (2 * spacing)), int(depth / (2 * spacing)) + 1):
-        yield Visual(f'floor_seam_y_{i}', (0, i * spacing, .002), (width, .009, .001), seam)
+    paint = (.69, .61, .40)
+    for i, x in enumerate((-5.04, -3.87, -1.63, -.47, 1.52, 2.68, 4.07, 5.23)):
+        for side in (-1, 1):
+            yield Visual(f'aisle_stripe_{i}_{side}', (x, side * 2.68, .002),
+                         (.038, 2.72, .001), paint)
+    for side in (-1, 1):
+        yield Visual(f'cross_aisle_stripe_{side}', (0, side * 1.03, .002),
+                     (12.4, .048, .001), paint)
 
 
 def numbers(*values):
@@ -374,7 +370,7 @@ def write_gazebo(name, width, depth, colour, boxes):
         else:
             write_sdf_visual(link, Visual('visual', (0, 0, 0), (sx, sy, sz), colour))
         if label == 'floor':
-            for part in floor_details(name, width, depth):
+            for part in floor_details(name):
                 write_sdf_visual(link, part, z_offset=-z)
     write_xml(SRC / 'vacuum_gazebo' / 'worlds' / f'{name}.world', sdf)
 
@@ -399,9 +395,11 @@ def write_mujoco(name, width, depth, colour, boxes):
     ET.SubElement(world, 'geom', name='floor', type='plane',
                   size=numbers(width / 2 + 0.5, depth / 2 + 0.5, 0.1),
                   rgba=numbers(*colour, 1))
-    floor_visuals = ET.SubElement(world, 'body', name='floor_visuals')
-    for part in floor_details(name, width, depth):
-        write_mjcf_visual(floor_visuals, part, 'floor')
+    parts = list(floor_details(name))
+    if parts:
+        floor_visuals = ET.SubElement(world, 'body', name='floor_visuals')
+        for part in parts:
+            write_mjcf_visual(floor_visuals, part, 'floor')
     for label, x, y, sx, sy, sz, colour in boxes:
         parts = furniture_parts(label, sx, sy, sz, colour)
         # MuJoCo's default viewer hides group 3. The lidar still uses these collision boxes.

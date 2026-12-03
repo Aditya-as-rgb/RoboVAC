@@ -52,7 +52,7 @@ from rosgraph_msgs.msg import Clock
 from sensor_msgs.msg import Image, Joy, LaserScan
 from std_msgs.msg import Float32, Int32, String
 from std_srvs.srv import Trigger
-from tf2_ros import Buffer, TransformListener
+from tf2_ros import Buffer, TransformException, TransformListener
 from tf2_msgs.msg import TFMessage
 from visualization_msgs.msg import Marker, MarkerArray
 
@@ -157,8 +157,6 @@ class GuiNode(Node):
                                      self.backend.on_coverage_markers, LATCHED),
             sub(MarkerArray, 'dirt/markers',
                                      self.backend.on_dirt_markers, LATCHED),
-            sub(MarkerArray, 'dirt/detected_markers',
-                                     self.backend.on_detected_markers, LATCHED),
             sub(String, 'dirt/detections',
                                      self.backend.on_detections, LATCHED),
             sub(Float32, 'coverage/percent',
@@ -419,15 +417,27 @@ class RosBackend(RobotBackend):
         self._seen('scan')
         if not self._throttled('scan', self.scan_rate):
             return
-        pose = self.pose
-        if pose is None:
+        frame = msg.header.frame_id
+        if self._node is None or not frame:
             return
+        stamp = _stamp_seconds(msg)
+        buffer = self._node.tf_buffer
+        try:
+            transform = buffer.lookup_transform('map', frame, Time.from_msg(msg.header.stamp))
+        except TransformException:
+            try:
+                transform = buffer.lookup_transform('map', frame, Time())
+            except TransformException:
+                return
+            if stamp and abs(_stamp_seconds(transform) - stamp) > 0.2:
+                return
+        q, p = transform.transform.rotation, transform.transform.translation
+        yaw = gridmap.quat_to_yaw(q.x, q.y, q.z, q.w)
         points = gridmap.scan_points(msg.ranges, msg.angle_min, msg.angle_increment,
-                                     pose.x, pose.y, pose.yaw, msg.range_min, msg.range_max,
+                                     p.x, p.y, yaw, msg.range_min, msg.range_max,
                                      step=2)
-        self.scan_received.emit(ScanData(tuple(points), pose.x, pose.y,
-                                         msg.range_min, msg.range_max,
-                                         _stamp_seconds(msg)))
+        self.scan_received.emit(ScanData(tuple(points), p.x, p.y,
+                                         msg.range_min, msg.range_max, stamp))
 
     def _path(self, msg, name):
         try:
@@ -491,11 +501,10 @@ class RosBackend(RobotBackend):
     def on_dirt_markers(self, msg):
         self._markers(msg, 'dirt')
 
-    def on_detected_markers(self, msg):
-        self._markers(msg, 'detected')
-
     def on_detections(self, msg):
         self._seen('detector')
+        if not self._throttled('detections', 2.0):
+            return
         try:
             body = json.loads(msg.data or '{}')
         except ValueError:
@@ -512,8 +521,7 @@ class RosBackend(RobotBackend):
                 continue
         self.detected_spots = len(spots)
         self.last_detections = Detections(tuple(spots), float(body.get('stamp', 0.0)))
-        if self._throttled('detections', 2.0):
-            self.detections_received.emit(self.last_detections)
+        self.detections_received.emit(self.last_detections)
 
     def on_coverage_pct(self, msg):
         self.coverage_pct = float(msg.data)
@@ -553,6 +561,18 @@ class RosBackend(RobotBackend):
 
     def on_clock(self, msg):
         sim = float(msg.clock.sec) + float(msg.clock.nanosec) * 1e-9
+        if sim < self.sim_time - 0.5:
+            # The GUI outlives the simulator. Keep static transforms and discard the
+            # dynamic cache from the previous timeline before accepting new poses.
+            if self._node is not None:
+                self._node.tf_buffer.clear()
+            self.rtf = status.RealTimeFactor()
+            self.amcl_cov = self.amcl_wall = None
+            self.pose = None
+            self.last_detections = Detections()
+            self.detected_spots = 0
+            self.pose_received.emit(None)
+            self.detections_received.emit(self.last_detections)
         self.sim_time = sim
         self.rtf.add(sim)
         self._seen('clock')

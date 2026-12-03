@@ -12,6 +12,8 @@ sensible ``safety`` (default 2 cm) and check the first real run.
 
 from dataclasses import dataclass, replace
 
+import numpy as np
+
 from . import core, sim
 
 
@@ -31,11 +33,17 @@ class Report:
 def evaluate(grid, plan, start_pose, pursuit):
     trails, total, failures = sim.run_plan(plan, start_pose, pursuit)
     tracker = core.CoverageTracker(grid, plan.masks.coverable, plan.params.clean_radius)
+    visited = np.zeros(grid.data.shape, dtype=bool)
     pts = []
     for tr in trails:
-        for x, y in tr:
-            tracker.stamp_xy(x, y)
+        xs, ys = np.asarray(tr).T
+        rows = np.floor((ys - grid.origin_y) / grid.resolution).astype(int)
+        cols = np.floor((xs - grid.origin_x) / grid.resolution).astype(int)
+        inside = (rows >= 0) & (rows < grid.height) & (cols >= 0) & (cols < grid.width)
+        visited[rows[inside], cols[inside]] = True
         pts.extend(tr[::4])
+    for row, col in zip(*np.nonzero(visited)):
+        tracker.stamp_cell(row, col)
     clearance = sim.min_clearance(pts, grid, plan.masks.blocked) if pts else float('inf')
     free = int((grid.data == 0).sum())
     cov_free = 100.0 * int((tracker.covered & (grid.data == 0)).sum()) / max(1, free)

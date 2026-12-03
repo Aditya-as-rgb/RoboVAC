@@ -46,7 +46,7 @@ class RobotBackend(QObject):
     coverage_received = Signal(object)       # model/Grid (cleaned-area overlay)
     costmap_received = Signal(str, object)   # 'global'|'local', model/Grid
     image_received = Signal(str, object)     # 'camera'|'debug', model/ImageFrame
-    pose_received = Signal(object)           # model/PoseEstimate
+    pose_received = Signal(object)           # model/PoseEstimate, or None after a clock reset
     scan_received = Signal(object)           # model/ScanData
     path_received = Signal(str, object)      # 'global'|'local', model/PathData
     markers_received = Signal(str, object)   # 'coverage'|'dirt'|'detected', MarkerSet

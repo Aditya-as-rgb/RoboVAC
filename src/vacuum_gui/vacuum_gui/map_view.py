@@ -273,8 +273,7 @@ class MapView(QGraphicsView):
             self._item_visible(layer, item)
 
     def set_markers(self, kind, marker_set):
-        layer = {'coverage': 'coverage_plan', 'dirt': 'dirt_truth',
-                 'detected': 'dirt_detected'}.get(kind)
+        layer = {'coverage': 'coverage_plan', 'dirt': 'dirt_truth'}.get(kind)
         if layer is None or self.grid is None:
             return
         self._clear_layer(layer)
@@ -336,35 +335,39 @@ class MapView(QGraphicsView):
         self._clear_layer('dirt_detected')
         if self.grid is None:
             return
-        font = QFont()
-        font.setPointSizeF(max(5.0, min(9.0, 0.22 / max(self.grid.resolution, 1e-6))))
+        radius = max(2.5, self.metres_to_px(0.12))
+        paths = {}
         for spot in detections.spots:
-            color = DIRT_COLORS.get(spot.kind, QColor(230, 230, 230))
-            radius = max(2.5, self.metres_to_px(0.14))
+            kind = spot.kind if spot.kind in DIRT_COLORS else 'dirt'
+            if kind not in paths:
+                paths[kind] = QPainterPath()
             centre = self.world_to_scene(spot.x, spot.y)
-            item = self.scene().addEllipse(
-                QRectF(centre.x() - radius, centre.y() - radius, radius * 2, radius * 2),
+            paths[kind].addEllipse(centre, radius, radius)
+        for kind, path in paths.items():
+            color = DIRT_COLORS.get(kind, QColor(230, 230, 230))
+            path.setFillRule(Qt.FillRule.WindingFill)
+            item = self.scene().addPath(
+                path,
                 QPen(color.lighter(120), 1.4),
                 QBrush(QColor(color.red(), color.green(), color.blue(), 90)))
             item.setZValue(9)
             self._item_visible('dirt_detected', item)
-            label = QGraphicsTextItem('%s %.2f' % (spot.kind, spot.conf))
-            label.setDefaultTextColor(color.lighter(130))
-            label.setFont(font)
-            label.setPos(centre.x() + radius, centre.y() - radius)
-            label.setZValue(10)
-            self.scene().addItem(label)
-            self._item_visible('dirt_detected', label)
-            item.setToolTip('%s  conf %.2f  hits %d' % (spot.kind, spot.conf, spot.hits))
 
     def set_pose(self, pose):
         self._pose = pose
+        if pose is None:
+            if self._robot_item is not None:
+                self._robot_item.hide()
+            self.clear_trail()
+            self._clear_layer('scan')
+            return
         if self.grid is None:
             return
         if self._robot_item is None:
             self._robot_item = self.scene().addPolygon(
                 QPolygonF(), QPen(QColor('#7bd88f'), 2.0), QBrush(QColor('#2f9e44')))
             self._robot_item.setZValue(11)
+        self._robot_item.show()
         size = max(5.0, self.metres_to_px(0.5))
         half = size / 2.0
         triangle = QPolygonF([

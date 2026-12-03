@@ -2,28 +2,6 @@
   <worldbody>
     <light name="room_light" pos="0 0 8" dir="0.2 0.1 -1" directional="true" ambient=".34 .32 .30" diffuse=".49 .49 .47" specular=".08 .08 .08" />
     <geom name="floor" type="plane" size="4 3.2 0.1" rgba="0.7 0.64 0.54 1" />
-    <body name="floor_visuals">
-      <geom name="floor_floor_seam_x_-5" type="box" pos="-3 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_x_-4" type="box" pos="-2.4 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_x_-3" type="box" pos="-1.8 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_x_-2" type="box" pos="-1.2 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_x_-1" type="box" pos="-0.6 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_x_0" type="box" pos="0 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_x_1" type="box" pos="0.6 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_x_2" type="box" pos="1.2 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_x_3" type="box" pos="1.8 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_x_4" type="box" pos="2.4 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_x_5" type="box" pos="3 0 0.002" size="0.0045 2.7 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_y_-4" type="box" pos="0 -2.4 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_y_-3" type="box" pos="0 -1.8 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_y_-2" type="box" pos="0 -1.2 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_y_-1" type="box" pos="0 -0.6 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_y_0" type="box" pos="0 0 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_y_1" type="box" pos="0 0.6 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_y_2" type="box" pos="0 1.2 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_y_3" type="box" pos="0 1.8 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-      <geom name="floor_floor_seam_y_4" type="box" pos="0 2.4 0.002" size="3.5 0.0045 0.0005" quat="1 0 0 0" rgba="0.64 0.58 0.5 1" group="2" contype="0" conaffinity="0" />
-    </body>
     <geom name="wall_west" type="box" pos="-3.5 0 1" size="0.06 2.76 1" rgba="0.72 0.74 0.73 1" group="0" />
     <geom name="wall_east" type="box" pos="3.5 0 1" size="0.06 2.76 1" rgba="0.72 0.74 0.73 1" group="0" />
     <geom name="wall_south" type="box" pos="0 -2.7 1" size="3.5 0.06 1" rgba="0.72 0.74 0.73 1" group="0" />

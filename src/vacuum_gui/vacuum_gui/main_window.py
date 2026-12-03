@@ -1065,9 +1065,10 @@ class MainWindow(QMainWindow):
             feedback.begin(button, verb)
         watchdog = QTimer(self)
         watchdog.setSingleShot(True)
+        wait_seconds = 60 if service == 'plan' else 10
         watchdog.timeout.connect(lambda: self._trigger_done(
-            service, False, 'no answer after 10 s - is the mission node running?'))
-        watchdog.start(10000)
+            service, False, 'no reply after %d s' % wait_seconds))
+        watchdog.start(wait_seconds * 1000)
         self._pending[service] = (toast, button, watchdog)
         self.backend.call_trigger(service)
 
